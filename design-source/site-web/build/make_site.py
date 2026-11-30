@@ -22,6 +22,7 @@ code = code.replace("class Component extends DCLogic", "var Component = class ex
 head = ('<meta name="viewport" content="width=device-width,initial-scale=1">\n'
         '<meta name="description" content="FIMAT Service : nettoyage de bureaux, copropriétés, vitres, maisons et appartements, fins de chantier. Devis gratuit.">\n'
         '<meta name="theme-color" content="#12306B">\n'
+        '<meta name="robots" content="noindex">\n'
         '<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">')
 p = t.replace('<script src="./support.js"></script>', head)
 p = re.sub(r'<script type="text/x-dc".*?</script>', '', p, flags=re.S)
