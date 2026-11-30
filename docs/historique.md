@@ -35,3 +35,9 @@ La version 2 n'a reçu aucune critique, mais pas non plus de validation explicit
 - Il veut de l'**audace maîtrisée** : moderne, animé, mais soigné.
 - Il tranche vite ; une série de propositions vaut mieux qu'une longue question.
 - Toujours contrôler le rendu avant de livrer : les premières livraisons du logo, non relues à l'écran, contenaient des défauts de tracé corrigés ensuite.
+
+## 3. Version 3 « verre poli » (Claude Code)
+
+1. Démo C2 mise en ligne en artefact privé : https://claude.ai/artifact/Jnhc42kdXSEVrkrfqUuBCz
+2. Demande : « une troisième version avec une écriture plus fine et un autre style nano texturé qui donne une impression de verre brillant et poli, signe de propreté, avec des effets de motion design, même un pulvérisateur qui envoie un liquide de nettoyage pour laver correctement les immeubles, avant et après, et d'autres animations très modernes et professionnelles ».
+3. Proposition `site/v3.html` (fichier écrit à la main, sans moteur de gabarit) : titres Montserrat 200/300, surfaces en verre poli avec grain, pulvérisateur interactif qui lave trois tours encrassées (compteur, reflets et éclats une fois propre), comparateur avant / après à la raclette, cartes de verre inclinables, méthode avec tube de liquide qui se remplit au défilement, bulles de savon, boutons magnétiques. Publiée : https://claude.ai/artifact/9y4vX1Q6kz2sYgnZfGvM5P (à confirmer par le client).
