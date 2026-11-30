@@ -1,0 +1,65 @@
+<title>Pistes site FIMAT</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;1,700;1,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : page de consultation, on envoie un seul lien pour recueillir des avis
+   IDEA un comparateur de maquettes : quatre pistes côte à côte, chacune avec son aperçu
+   PICTURE la capture du premier écran de chaque piste, grande
+   COLOUR blanc, bleu marine FIMAT, or en accent fin
+   TYPE Montserrat (police de la marque)
+   LAYOUT ordinateur : deux colonnes de cartes ; téléphone : une colonne */
+:root{color-scheme:light dark;--bg:light-dark(#FFFFFF,#0B1F4D);--ink:light-dark(#12306B,#EEF3FB);--mu:light-dark(#4A5A78,#C9D6EE);--line:light-dark(#DCE6F3,rgba(255,255,255,.16));--card:light-dark(#F5F9FE,rgba(255,255,255,.05));--or:light-dark(#96690B,#F0C24F);--btn:light-dark(#12306B,#F0C24F);--btnink:light-dark(#FFFFFF,#0B1F4D)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Montserrat,'Trebuchet MS',Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+header .wrap{display:flex;flex-direction:column;gap:14px}
+.brand{font-weight:800;font-style:italic;font-size:22px}.brand span{color:var(--or);font-weight:700;font-size:15px;margin-left:4px}
+h1{margin:0;font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.intro{margin:0;max-width:44em;color:var(--mu);font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{font-size:13.5px;font-weight:700;color:var(--or)}
+h2{margin:0;font-size:22px;font-weight:700;line-height:1.2}
+.body p{margin:0;color:var(--mu)}
+.go{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--btn);color:var(--btnink);font-weight:700;text-decoration:none}
+.go:hover{filter:brightness(1.1)}
+.go svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ask{border-top:1px solid var(--line)}
+.ask ol{margin:10px 0 0;padding-left:1.3em;color:var(--mu);display:flex;flex-direction:column;gap:6px}
+.ask h2{font-size:20px}
+.small{font-size:14px;color:var(--mu);margin:18px 0 0}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<header class="band">
+<div class="wrap">
+<div class="brand">FIMAT<span>Service</span></div>
+<h1>Quatre pistes pour la page d'accueil du site</h1>
+<p class="intro">Ouvrez chaque piste, sur ordinateur et sur téléphone, puis dites-nous laquelle vous préférez et pourquoi. Sur le premier écran de chacune, vous pouvez nettoyer la vitre ou la façade vous-même, à la souris ou au doigt.</p>
+</div>
+</header>
+
+<main class="band" style="padding-top:0">
+<div class="wrap grid">
+<article class="card"><img src="v2.jpg" alt="Aperçu de la piste A : vitre embuée devant une ville au lever du soleil, panneau bleu nuit avec le titre"><div class="body"><span class="tag">Piste A · version de départ</span><h2>La vitre embuée</h2><p>Une vitre embuée devant la ville au lever du soleil : on l'essuie pour découvrir le site. Titres en gras, panneaux en verre dépoli bleu nuit, boutons dorés.</p><a class="go" href="https://claude.ai/artifact/Jnhc42kdXSEVrkrfqUuBCz">Ouvrir la piste A<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+<article class="card"><img src="v3.jpg" alt="Aperçu de la piste B : tours de verre lavées par un pulvérisateur, écriture fine sur fond clair"><div class="body"><span class="tag">Piste B</span><h2>Le verre poli</h2><p>Écriture fine, surfaces en verre brillant et texturé. Un pulvérisateur puis une raclette lavent les tours ; avant / après à la raclette, sol qui reflète la ville.</p><a class="go" href="https://claude.ai/artifact/VNNrgVyJALNinvHd246viE">Ouvrir la piste B<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+<article class="card"><img src="nuit.jpg" alt="Aperçu de la piste C : ville de nuit plein écran, titre en lettres fines, filets dorés"><div class="body"><span class="tag">Piste C</span><h2>La nuit</h2><p>La ville de nuit en plein écran, lune et fenêtres éclairées, comme un palace. Titres à empattements, angles vifs et filets dorés.</p><a class="go" href="https://claude.ai/artifact/Kg1tbFmfCP9X4vPgav6bC8">Ouvrir la piste C<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+<article class="card"><img src="prec.jpg" alt="Aperçu de la piste D : ville de jour plein écran, titre large et géométrique, boutons en bloc"><div class="body"><span class="tag">Piste D</span><h2>La précision</h2><p>La ville de jour en plein écran, lettres larges et géométriques, règles graduées, angles nets. Prestations présentées en onglets.</p><a class="go" href="https://claude.ai/artifact/YcQGg12oyNhB7Uj4V7T47F">Ouvrir la piste D<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
+</div>
+</main>
+
+<section class="band ask">
+<div class="wrap">
+<h2>Ce qui nous aide pour votre avis</h2>
+<ol>
+<li>La piste que vous préférez, et celle que vous aimez le moins.</li>
+<li>Ce qui donne confiance, ou au contraire ce qui gêne.</li>
+<li>Un détail à garder d'une autre piste.</li>
+</ol>
+<p class="small">Ce sont des maquettes : les textes ne sont pas définitifs, les informations entre crochets (téléphone, ville, délais…) seront complétées, et le formulaire de devis n'envoie encore rien.</p>
+</div>
+</section>
