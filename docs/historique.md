@@ -1,0 +1,37 @@
+# Déroulé du projet et retours du client
+
+Résumé chronologique. Les citations sont les messages du client, fautes de frappe corrigées.
+
+## 1. Logo et charte graphique
+
+1. Demande initiale : « un logo et une charte graphique simple, innovant, classe et luxueux pour un service de nettoyage », avec une image de sérénité, de propreté, d'excellence, « surtout minutieux dans les détails ». Formulaire : nom FIMAT Service ; monogramme ou symbole abstrait + nom ; quatre pistes ; charte en page à faire défiler.
+2. Première série (pistes minimales, monogrammes) : **rejetée**. Demande d'« une proposition diamétralement opposée, imagée ».
+3. Série illustrée bleu et or : « Service » en or, trois propositions, puis un pulvérisateur discret, puis des symboles de propreté qui inspirent confiance.
+4. Piste Art déco tentée : **rejetée** (« non, fais trois propositions comme la 2, on va sur cette piste »).
+5. Proposition E (bouclier) **éliminée**. Deux séries de plus (« non, toujours pas, continue »).
+6. « J'aime bien les I, J, K, mais utilise les styles de texte de départ » (pas de police manuscrite).
+7. Choix : proposition **I, texte 2**, « avec le pulvérisateur bien visible qui pulvérise tout le bâtiment ». Variantes I-1, I-2, I-3.
+8. **Choix final : I-3**, avec la signature « La propreté de vos espaces, notre signature d'excellence. » Demande de la charte complète : icônes, profil, e-mail, réseaux sociaux, bannière, goodies, voiture, miniature, versions légères et simplifiées.
+9. Export des fichiers, y compris JPG.
+10. Position de la signature : d'abord déplacée à droite sur deux lignes, **refusé** ; version retenue : « une seule couche, en haut à droite, pour le contour ».
+11. « Mets le slogan sur les grands formats, avec et sans » : chaque grand format existe dans les deux versions.
+
+## 2. Site web
+
+1. Demande : construire un site sur ce visuel, en s'inspirant de https://unicmultiservices.fr/ et des meilleurs du secteur ; d'abord le plan. Prestations : celles de la classe 37.
+2. Plan accepté ; demande d'« une maquette qui sort du commun et qui reprend les codes modernes ».
+3. **Maquette A** (premier écran marine, grille de services, avant / après) : jugée trop proche de la référence. « Une autre maquette qui n'a rien à voir visuellement avec mon exemple de référence. »
+4. **Maquette B** (éditoriale, fond ivoire) : « La proposition n'est pas bonne. Sois un peu inventif et pro, un expert en design web, n'hésite pas à y insérer du motion design. »
+5. **Maquette C « la vitre »** : « C'est un bon début, retouche encore la page, innove encore un peu, je veux une page moderne. »
+6. **C version 2** : verre dépoli, compteur de propreté, galerie figée des prestations, grille des engagements, devis en trois choix.
+7. « Adapte-le de manière responsive, sa visualisation finale sur mobile » : adaptation téléphone et tablette, cadre téléphone sur le canevas. Le canevas ayant été partagé publiquement entre-temps, le client a confirmé : « mets à jour le lien public aussi ».
+8. « Finalement je veux un lien plus parlant, on va basculer sur Claude Code » : création de ce dépôt.
+
+La version 2 n'a reçu aucune critique, mais pas non plus de validation explicite de chaque section : considérer la direction comme retenue, et les textes comme à valider.
+
+## Ce que ces retours apprennent
+
+- Il préfère l'**illustré et le parlant** à l'abstrait et au minimal.
+- Il veut de l'**audace maîtrisée** : moderne, animé, mais soigné.
+- Il tranche vite ; une série de propositions vaut mieux qu'une longue question.
+- Toujours contrôler le rendu avant de livrer : les premières livraisons du logo, non relues à l'écran, contenaient des défauts de tracé corrigés ensuite.

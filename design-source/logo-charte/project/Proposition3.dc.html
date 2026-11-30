@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>FIMAT Service, proposition 3 : l'Arche</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Jost:wght@400;500&family=Poiret+One&display=swap" rel="stylesheet">
+<style>
+body{margin:0;--d:#0E3B31;--g:#D8B36A}
+a{color:#7E6126}a:hover{color:#151515}
+.tB{--d:#0F1E2E}.tN{--d:#151515}
+.dk{background:var(--d);color:#F5F1E6}
+.onl{--g:#A8853F;color:var(--d)}
+.gs{fill:none;stroke:var(--g)}.gf{fill:var(--g)}.df{fill:var(--d)}
+.wf{fill:#F5F1E6}.onl .wf{fill:var(--d)}
+.po{font-family:'Poiret One','Century Gothic',sans-serif}
+.cg{font-family:'Cormorant Garamond',Garamond,'Times New Roman',serif;font-style:italic;font-weight:500}
+.k{font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:#7E6126}
+.h{margin:0;font-family:'Poiret One','Century Gothic',sans-serif;font-size:clamp(30px,4vw,42px);font-weight:400;line-height:1.15;color:var(--d)}
+.cap{font-size:13.5px;color:#5B5B55;margin-top:12px}
+.bt{min-height:44px;padding:0 18px;border:1px solid #D8B36A;background:transparent;color:#F5F1E6;font:500 12px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.tE .bE,.tB .bB,.tN .bN{background:#D8B36A;color:#151515}
+</style>
+</helmet>
+<div class="t{{th}}" style="background:#F5F1E6;color:#151515;font-family:Jost,'Century Gothic','Trebuchet MS',sans-serif;font-size:16px;line-height:1.55">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="arc"><path class="gs" d="M40 236V120A80 80 0 0 1 200 120V236Z" style="stroke-width:2.2"></path><path class="gs" d="M50 236V120A70 70 0 0 1 190 120V236" style="stroke-width:.9"></path></g>
+<g id="ray"><path class="gs" d="M120 170V58M126.7 170.9L154.2 68.5M133 173.5L178 95.5M138.4 177.6L184.3 131.7M142.5 183L182.4 160M145.1 189.3L181.8 179.4M113.3 170.9L85.8 68.5M107 173.5L62 95.5M101.6 177.6L55.7 131.7M97.5 183L57.6 160M94.9 189.3L58.2 179.4" style="stroke-width:1.3;stroke-linecap:round"></path></g>
+<g id="sun"><path class="gf" d="M102 196A18 18 0 0 1 138 196Z"></path><path class="gs" d="M50 196H190" style="stroke-width:1.3"></path></g>
+<g id="ref"><path class="gs" d="M88 207H152M100 216H140M110 225H130" style="stroke-width:1.3;stroke-linecap:round"></path></g>
+<g id="str"><path class="gf" d="M120 8Q120 20 132 20Q120 20 120 32Q120 20 108 20Q120 20 120 8Z"></path></g>
+<g id="emb"><use href="#arc"></use><use href="#ray"></use><use href="#sun"></use><use href="#ref"></use><use href="#str"></use></g>
+<g id="lgo">
+<g transform="translate(30 0)"><use href="#emb"></use></g>
+<text class="po wf" x="150" y="296" textLength="210" style="font-size:58px;text-anchor:middle">FIMAT</text>
+<path class="gs" d="M58 327H102M198 327H242" style="stroke-width:1.2"></path>
+<text class="cg gf" x="150" y="338" style="font-size:34px;text-anchor:middle">Service</text>
+</g>
+</defs></svg>
+
+<header class="dk" style="padding:80px 32px 72px;display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center">
+<span class="k" style="color:#D8B36A">Proposition 3 · L'Arche</span>
+<svg viewBox="0 0 300 350" role="img" aria-label="Logo FIMAT Service : un soleil levant dans une arche, dessiné au trait d'or" style="width:100%;max-width:300px;height:auto"><use href="#lgo"></use></svg>
+<p class="cg" style="margin:0;font-size:26px;line-height:1.3;max-width:600px">Des espaces sublimés, une propreté d'exception.</p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px">
+<button type="button" class="bt bE" onClick="{{pickE}}" aria-pressed="{{onE}}">Vert émeraude</button>
+<button type="button" class="bt bB" onClick="{{pickB}}" aria-pressed="{{onB}}">Bleu nuit</button>
+<button type="button" class="bt bN" onClick="{{pickN}}" aria-pressed="{{onN}}">Noir</button>
+</div>
+</header>
+
+<section style="max-width:1120px;margin:0 auto;padding:64px 32px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;margin-bottom:36px">
+<span class="k">01 · Lecture</span>
+<h2 class="h">La lumière entre dans un lieu impeccable</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:20px">
+<div class="onl" style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:10px"><div style="height:76px;display:flex;align-items:flex-end"><svg viewBox="34 34 172 208" aria-hidden="true" style="height:76px;width:63px"><use href="#arc"></use></svg></div><strong style="font-weight:500;font-size:17px">L'arche</strong><span style="font-size:14.5px;color:#5B5B55">Une porte, une fenêtre, un hall : vos espaces, du bureau à la résidence.</span></div>
+<div class="onl" style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:10px"><div style="height:76px;display:flex;align-items:flex-end"><svg viewBox="46 172 148 30" aria-hidden="true" style="height:30px;width:148px"><use href="#sun"></use></svg></div><strong style="font-weight:500;font-size:17px">Le soleil levant</strong><span style="font-size:14.5px;color:#5B5B55">La clarté du matin, quand tout est prêt avant l'arrivée de vos occupants.</span></div>
+<div class="onl" style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:10px"><div style="height:76px;display:flex;align-items:flex-end"><svg viewBox="50 54 140 142" aria-hidden="true" style="height:76px;width:75px"><use href="#ray"></use></svg></div><strong style="font-weight:500;font-size:17px">Les rayons</strong><span style="font-size:14.5px;color:#5B5B55">L'éclat du propre. En second regard, la brume en éventail d'un pulvérisateur.</span></div>
+<div class="onl" style="background:#FFFFFF;padding:24px;display:flex;flex-direction:column;gap:10px"><div style="height:76px;display:flex;align-items:flex-end"><svg viewBox="46 172 148 58" aria-hidden="true" style="height:58px;width:148px"><use href="#sun"></use><use href="#ref"></use></svg></div><strong style="font-weight:500;font-size:17px">Le reflet</strong><span style="font-size:14.5px;color:#5B5B55">Trois traits sous l'horizon : un sol si net qu'il renvoie la lumière.</span></div>
+</div>
+</section>
+
+<section style="max-width:1120px;margin:0 auto;padding:64px 32px;box-sizing:border-box;border-top:1px solid #DCD6C6">
+<div style="display:flex;flex-direction:column;gap:12px;margin-bottom:36px">
+<span class="k">02 · Variantes</span>
+<h2 class="h">Le logo et ses versions</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:28px 20px">
+<figure style="margin:0">
+<div class="dk" style="height:250px;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 300 350" role="img" aria-label="Logo FIMAT Service, version verticale sur fond sombre" style="height:206px;width:auto"><use href="#lgo"></use></svg>
+</div>
+<figcaption class="cap">Version principale · or sur fond sombre</figcaption>
+</figure>
+<figure style="margin:0">
+<div class="onl" style="background:#FFFFFF;border:1px solid #DCD6C6;box-sizing:border-box;height:250px;display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 300 350" role="img" aria-label="Logo FIMAT Service, version verticale sur fond clair" style="height:206px;width:auto"><use href="#lgo"></use></svg>
+</div>
+<figcaption class="cap">Fond clair · nom sombre, trait en or profond</figcaption>
+</figure>
+<figure style="margin:0">
+<div class="dk" style="height:250px;display:flex;align-items:center;justify-content:center;padding:0 16px">
+<svg viewBox="0 0 420 244" role="img" aria-label="Logo FIMAT Service, version horizontale" style="width:100%;max-width:230px;height:auto">
+<g transform="translate(0 30) scale(.8) translate(-40 -8)"><use href="#emb"></use></g>
+<path class="gs" d="M146 44V200" style="stroke-width:1.2"></path>
+<text class="po wf" x="164" y="128" textLength="244" style="font-size:72px">FIMAT</text>
+<text class="cg gf" x="166" y="178" style="font-size:42px">Service</text>
+</svg>
+</div>
+<figcaption class="cap">Version horizontale · en-têtes, véhicule</figcaption>
+</figure>
+<figure style="margin:0">
+<div class="dk" style="height:250px;display:flex;align-items:center;justify-content:center">
+<svg viewBox="30 0 180 246" role="img" aria-label="Emblème FIMAT Service seul" style="height:176px;width:auto"><use href="#emb"></use></svg>
+</div>
+<figcaption class="cap">Emblème seul · profil, broderie, sceau doré</figcaption>
+</figure>
+</div>
+</section>
+
+<section style="max-width:1120px;margin:0 auto;padding:64px 32px;box-sizing:border-box;border-top:1px solid #DCD6C6">
+<div style="display:flex;flex-direction:column;gap:12px;margin-bottom:36px">
+<span class="k">03 · Couleurs</span>
+<h2 class="h">Un fond profond, de l'or, de l'ivoire</h2>
+<p style="margin:0;max-width:640px;color:#5B5B55">Un seul fond sombre à retenir parmi les trois. L'or et l'ivoire ne changent pas.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(160px,100%),1fr));gap:24px 16px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:108px;background:#0E3B31;margin-bottom:6px"></div><strong style="font-weight:500;font-size:17px">Vert émeraude</strong><span style="font-size:13.5px;color:#5B5B55;line-height:1.4">Fond au choix · le plus serein</span><span style="font-size:12.5px;line-height:1.6">HEX #0E3B31<br>RVB 14 · 59 · 49</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:108px;background:#0F1E2E;margin-bottom:6px"></div><strong style="font-weight:500;font-size:17px">Bleu nuit</strong><span style="font-size:13.5px;color:#5B5B55;line-height:1.4">Fond au choix · le plus institutionnel</span><span style="font-size:12.5px;line-height:1.6">HEX #0F1E2E<br>RVB 15 · 30 · 46</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:108px;background:#151515;margin-bottom:6px"></div><strong style="font-weight:500;font-size:17px">Noir</strong><span style="font-size:13.5px;color:#5B5B55;line-height:1.4">Fond au choix · le plus luxueux</span><span style="font-size:12.5px;line-height:1.6">HEX #151515<br>RVB 21 · 21 · 21</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:108px;background:#D8B36A;margin-bottom:6px"></div><strong style="font-weight:500;font-size:17px">Or</strong><span style="font-size:13.5px;color:#5B5B55;line-height:1.4">Emblème et « Service » sur fond sombre</span><span style="font-size:12.5px;line-height:1.6">HEX #D8B36A<br>RVB 216 · 179 · 106</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:108px;background:#A8853F;margin-bottom:6px"></div><strong style="font-weight:500;font-size:17px">Or profond</strong><span style="font-size:13.5px;color:#5B5B55;line-height:1.4">Emblème et « Service » sur fond clair</span><span style="font-size:12.5px;line-height:1.6">HEX #A8853F<br>RVB 168 · 133 · 63</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:108px;background:#F5F1E6;border:1px solid #DCD6C6;box-sizing:border-box;margin-bottom:6px"></div><strong style="font-weight:500;font-size:17px">Ivoire</strong><span style="font-size:13.5px;color:#5B5B55;line-height:1.4">Nom sur fond sombre, fonds clairs</span><span style="font-size:12.5px;line-height:1.6">HEX #F5F1E6<br>RVB 245 · 241 · 230</span></div>
+</div>
+</section>
+
+<section style="max-width:1120px;margin:0 auto;padding:64px 32px;box-sizing:border-box;border-top:1px solid #DCD6C6">
+<div style="display:flex;flex-direction:column;gap:12px;margin-bottom:36px">
+<span class="k">04 · Typographies</span>
+<h2 class="h">Trois voix, chacune à sa place</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px">
+<div class="onl" style="background:#FFFFFF;border:1px solid #DCD6C6;padding:28px;display:flex;flex-direction:column;gap:8px">
+<span class="po" aria-hidden="true" style="font-size:64px;line-height:1;letter-spacing:.12em">FIMAT</span>
+<strong style="font-weight:500;font-size:18px;color:#151515">Poiret One</strong>
+<span style="font-size:14px;color:#5B5B55">Le nom et les titres. Un trait fin et géométrique, de la même main que l'emblème.</span>
+</div>
+<div class="onl" style="background:#FFFFFF;border:1px solid #DCD6C6;padding:28px;display:flex;flex-direction:column;gap:8px">
+<span class="cg" aria-hidden="true" style="font-size:64px;line-height:1;color:#A8853F">Service</span>
+<strong style="font-weight:500;font-size:18px;color:#151515">Cormorant Garamond Italique</strong>
+<span style="font-size:14px;color:#5B5B55">« Service » et la signature, toujours en or.</span>
+</div>
+<div class="onl" style="background:#FFFFFF;border:1px solid #DCD6C6;padding:28px;display:flex;flex-direction:column;gap:8px">
+<span aria-hidden="true" style="font-size:64px;line-height:1">Aa</span>
+<strong style="font-weight:500;font-size:18px;color:#151515">Jost</strong>
+<span style="font-size:14px;color:#5B5B55">Textes courants, coordonnées, devis.</span>
+</div>
+</div>
+</section>
+
+<section style="max-width:1120px;margin:0 auto;padding:64px 32px;box-sizing:border-box;border-top:1px solid #DCD6C6">
+<div style="display:flex;flex-direction:column;gap:12px;margin-bottom:36px">
+<span class="k">05 · Applications</span>
+<h2 class="h">La marque sur le terrain</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:28px 20px;margin-bottom:40px">
+<figure style="margin:0">
+<div style="background:#FFFFFF;border:1px solid #DCD6C6;padding:28px 24px">
+<svg viewBox="0 0 640 290" role="img" aria-label="Fourgon sombre portant le logo FIMAT Service en or" style="width:100%;height:auto;display:block">
+<path class="df" d="M28 222V72Q28 56 44 56H412Q430 56 442 70L494 132L580 148Q604 153 604 178V222Z"></path>
+<path d="M404 74H424L470 130H404Z" style="fill:#E3E6E1"></path>
+<path d="M388 56V222" style="fill:none;stroke:#F5F1E6;stroke-width:.6;opacity:.35"></path>
+<path class="gs" d="M28 190H604" style="stroke-width:1.2"></path>
+<circle cx="140" cy="222" r="42" style="fill:#FFFFFF"></circle><circle cx="500" cy="222" r="42" style="fill:#FFFFFF"></circle>
+<circle cx="140" cy="222" r="33" style="fill:#1E1E1E"></circle><circle cx="500" cy="222" r="33" style="fill:#1E1E1E"></circle>
+<circle cx="140" cy="222" r="12" style="fill:#F5F1E6"></circle><circle cx="500" cy="222" r="12" style="fill:#F5F1E6"></circle>
+<path d="M10 256H630" style="fill:none;stroke:#B9B4A6;stroke-width:1"></path>
+<g transform="translate(62 68) scale(.48) translate(-40 -8)"><use href="#emb"></use></g>
+<text class="po wf" x="158" y="126" textLength="160" style="font-size:46px">FIMAT</text>
+<text class="cg gf" x="160" y="158" style="font-size:27px">Service</text>
+<text x="200" y="212" style="font-size:13px;letter-spacing:.08em;fill:#F5F1E6">[Téléphone] · [Site web]</text>
+</svg>
+</div>
+<figcaption class="cap">Covering sombre mat, emblème et filet en adhésif doré, nom en ivoire.</figcaption>
+</figure>
+<figure style="margin:0">
+<div style="background:#FFFFFF;border:1px solid #DCD6C6;padding:28px 24px">
+<svg viewBox="0 0 640 290" role="img" aria-label="Polo sombre, face et dos, avec l'emblème FIMAT Service brodé en or" style="width:100%;height:auto;display:block">
+<path class="df" d="M100 30L52 48L14 106L52 132L78 106V270H232V106L258 132L296 106L258 48L210 30Q155 58 100 30Z"></path>
+<path class="gs" d="M100 30L155 80L210 30" style="stroke-width:1.2"></path>
+<g transform="translate(184 92) scale(.16) translate(-40 -8)"><use href="#emb"></use></g>
+<g transform="translate(330 0)">
+<path class="df" d="M100 30L52 48L14 106L52 132L78 106V270H232V106L258 132L296 106L258 48L210 30Q155 42 100 30Z"></path>
+<g transform="translate(119 78) scale(.45) translate(-40 -8)"><use href="#emb"></use></g>
+<text class="po wf" x="155" y="214" textLength="96" style="font-size:26px;text-anchor:middle">FIMAT</text>
+</g>
+</svg>
+</div>
+<figcaption class="cap">Polo sombre, liseré d'or au col. Emblème brodé côté cœur (4 cm), repris en grand dans le dos avec le nom.</figcaption>
+</figure>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px 32px;align-items:flex-start">
+<figure style="margin:0;flex:1 1 300px;max-width:340px">
+<div class="dk" style="aspect-ratio:340/220;box-shadow:0 12px 30px rgba(21,21,21,.16);display:flex;align-items:center;justify-content:center">
+<svg viewBox="0 0 300 350" role="img" aria-label="Logo FIMAT Service" style="height:168px;width:auto"><use href="#lgo"></use></svg>
+</div>
+<figcaption class="cap">Carte de visite 85 × 55 mm · recto, dorure à chaud</figcaption>
+</figure>
+<figure style="margin:0;flex:1 1 300px;max-width:340px">
+<div class="onl" style="aspect-ratio:340/220;background:#FFFFFF;box-shadow:0 12px 30px rgba(21,21,21,.16);padding:24px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px">
+<span class="po" style="font-size:20px;letter-spacing:.08em">[Prénom NOM]</span>
+<span style="font-size:10.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:#7E6126">[Fonction]</span>
+<div aria-hidden="true" style="width:32px;height:1px;background:#A8853F;margin:10px 0 8px"></div>
+<span style="font-size:11.5px;line-height:1.6">[Téléphone]<br>[E-mail]<br>[Site web] · [Adresse]</span>
+<span class="cg" style="font-size:14px;color:#7E6126;margin-top:auto">Des espaces sublimés, une propreté d'exception.</span>
+</div>
+<figcaption class="cap">Verso blanc mat, coordonnées sombres, signature en or</figcaption>
+</figure>
+</div>
+</section>
+
+<footer class="dk" style="padding:32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;font-size:13px">
+<span>FIMAT Service · Proposition 3 · L'Arche</span>
+<span>Polices Poiret One, Cormorant Garamond et Jost : Google Fonts, licence libre OFL.</span>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"fond":{"editor":"enum","options":["Vert émeraude","Bleu nuit","Noir"],"default":"Vert émeraude"},"$preview":{"width":1360,"height":3800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var self = this;
+    var st = this.state || {};
+    var map = { 'Vert émeraude': 'E', 'Bleu nuit': 'B', 'Noir': 'N' };
+    var th = st.th || map[this.props.fond] || 'E';
+    return {
+      th: th,
+      onE: th === 'E', onB: th === 'B', onN: th === 'N',
+      pickE: function () { self.setState({ th: 'E' }); },
+      pickB: function () { self.setState({ th: 'B' }); },
+      pickN: function () { self.setState({ th: 'N' }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>@@TITLE@@</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500;1,700;1,800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth}
+a{color:#1D4FB3}a:hover{color:#12306B}
+.rt{container-type:inline-size}
+.cc{fill:currentColor}.ac{fill:#F0C24F}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.h{text-wrap:balance;margin:0;font-weight:800;font-style:italic;line-height:1.04;letter-spacing:-.02em;font-size:clamp(30px,3.7cqw,52px)}
+.bg{white-space:nowrap;position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;border:0;background:#F0C24F;color:#0B1F4D;font:700 16px Montserrat,sans-serif;text-decoration:none;cursor:pointer;box-sizing:border-box;transition:transform .25s,background .25s}
+.bg::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.8),transparent);animation:sh 3.6s ease-in-out infinite}
+.bg:hover{background:#FFD772;color:#0B1F4D;transform:translateY(-2px)}
+.bg .ic{transition:transform .25s}.bg:hover .ic{transform:translateX(4px)}
+.gh{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:999px;border:1.5px solid currentColor;color:#12306B;font:700 16px Montserrat,sans-serif;text-decoration:none;box-sizing:border-box;transition:background .25s,color .25s}
+.gh:hover{background:#12306B;color:#FFFFFF}.gw1{color:#FFFFFF}.gw1:hover{background:#FFFFFF;color:#0B1F4D}
+.gn{background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border:1px solid rgba(255,255,255,.7);box-shadow:0 10px 30px rgba(8,26,68,.18)}
+.gd{background:rgba(8,26,68,.76);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 80px rgba(8,26,68,.4)}
+.gt{background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);transition:transform .3s,background .3s,border-color .3s}
+.gt:hover{transform:translateY(-6px);background:rgba(255,255,255,.12);border-color:rgba(240,194,79,.6)}
+.nv .nb{transition:transform .45s cubic-bezier(.2,.7,.2,1)}.nv.hd .nb{transform:translateY(-160%)}
+.sp{position:absolute;top:0;left:0;right:0;height:3px;background:#F0C24F;transform-origin:left;transform:scaleX(0)}
+.hh{min-height:var(--vh,860px)}
+.p0,.p1,.p2,.p3{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.p0{transform:translate(calc(var(--mx,0)*-4px),calc(var(--my,0)*-2px))}.p1{transform:translate(calc(var(--mx,0)*-9px),calc(var(--my,0)*-4px))}.p2{transform:translate(calc(var(--mx,0)*-18px),calc(var(--my,0)*-7px))}.p3{transform:translate(calc(var(--mx,0)*-32px),calc(var(--my,0)*-11px))}
+.cl{animation:cl 34s ease-in-out infinite alternate}
+.sq{position:absolute;left:0;top:0;width:148px;height:148px;margin:-74px 0 0 -74px;border-radius:50%;border:1.5px solid rgba(255,255,255,.95);box-shadow:0 0 0 1px rgba(11,31,77,.22),inset 0 0 28px rgba(255,255,255,.3);pointer-events:none;opacity:0;transition:opacity .25s;z-index:1}
+.sq::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:#F0C24F}
+.hh.on .sq{opacity:1}.hh.on canvas{cursor:none}
+.rb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(8,26,68,.82);color:#FFFFFF;font:600 14px Montserrat,sans-serif;cursor:pointer;transition:background .25s}.rb:hover{background:#1D4FB3}
+.lm{display:block;overflow:hidden;padding:0 .1em .08em 0;margin-bottom:-.08em}.ln{display:block;animation:up 1s cubic-bezier(.2,.75,.1,1) both}
+.fd{animation:fd .9s ease-out both}.fb{animation:fd .9s ease-out backwards}.tw{animation:tw 3s ease-in-out infinite}.mq{animation:mq 36s linear infinite}.bob{animation:bob 1.8s ease-in-out infinite}.dw{stroke-dasharray:1;animation:dw 1.4s ease-out both}.rot{transform-origin:100px 100px;animation:rot 26s linear infinite}
+.ck{stroke-dasharray:1;animation:ck 6s ease-in-out infinite}
+.gw{position:absolute;left:0;top:0;width:560px;height:560px;margin:-280px 0 0 -280px;border-radius:50%;background:radial-gradient(circle,rgba(240,194,79,.36),rgba(240,194,79,0) 62%);pointer-events:none;opacity:0;transition:opacity .5s}
+.eg:hover .gw{opacity:1}
+.ga{position:absolute;right:-120px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(59,143,224,.42),rgba(59,143,224,0) 62%);pointer-events:none;animation:dr 16s ease-in-out infinite alternate}
+@keyframes sh{0%,55%{left:-60%}100%{left:130%}}@keyframes up{from{transform:translateY(112%)}}@keyframes fd{from{opacity:0;transform:translateY(18px)}}@keyframes tw{50%{opacity:.2}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes bob{50%{transform:translateY(8px)}}@keyframes dw{from{stroke-dashoffset:1}}
+@keyframes cl{from{transform:translateX(-90px)}to{transform:translateX(90px)}}@keyframes rot{to{transform:rotate(360deg)}}@keyframes dr{to{transform:translate(-340px,260px)}}
+@keyframes ck{0%,4%{stroke-dashoffset:1}14%,84%{stroke-dashoffset:0}94%,100%{stroke-dashoffset:1}}
+@keyframes rv{from{opacity:0;transform:translateY(46px);filter:blur(12px)}}@keyframes wd{from{opacity:.16}}@keyframes gl{from{transform:scaleX(0)}}
+@supports (animation-timeline:view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 5% entry 75%}.wd{animation:wd linear both;animation-timeline:view();animation-range:entry 70% cover 45%}.gl{animation:gl linear both;animation-timeline:view();animation-range:entry 40% cover 50%}}
+.ps{display:flex;flex-direction:column;gap:28px;padding:96px 0 64px;box-sizing:border-box}
+.pt{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:8px max(32px,calc((100cqw - 1280px)/2))}
+.pt::-webkit-scrollbar{display:none}
+.pi{display:flex;gap:24px;width:max-content}
+.sc{flex:none;width:min(440px,80cqw);min-height:440px;box-sizing:border-box;border-radius:36px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;position:relative;overflow:hidden;scroll-snap-align:center;transition:transform .35s}
+.sc:hover{transform:translateY(-6px)}
+.h2p{display:none}
+.rt.pin .ps{position:sticky;top:0;height:var(--vh);padding:104px 0 34px;overflow:hidden;justify-content:center}
+.rt.pin .pt{overflow:visible;flex:1;min-height:0;max-height:540px;scroll-snap-type:none}
+.rt.pin .pi{height:100%;will-change:transform}
+.rt.pin .sc{min-height:0}
+.rt.pin .h2p{display:inline}.rt.pin .h2f{display:none}
+.mc{transition:background .35s,color .35s,transform .35s}.mc p{transition:color .35s}.mc .nu{transition:color .35s}
+.mc:hover{background:#12306B!important;color:#FFFFFF;transform:translateY(-6px)}.mc:hover p{color:#D5E0F5!important}.mc:hover .nu{color:#F0C24F!important}
+.bn{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@container (min-width:720px){.bn{grid-template-columns:repeat(2,minmax(0,1fr))}.b2{grid-column:span 2}}
+@container (min-width:1040px){.bn{grid-template-columns:repeat(4,minmax(0,1fr))}.br2{grid-row:span 2}}
+.ch{min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid #C9D6EA;background:#FFFFFF;color:#12306B;font:600 15px Montserrat,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.ch:hover{border-color:#12306B;transform:translateY(-2px)}.ch[aria-pressed="true"]{background:#12306B;color:#FFFFFF;border-color:#12306B}
+.fq{border-bottom:1px solid #C9D6EA;padding:22px 0}.fq summary{display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:19px;cursor:pointer;list-style:none}.fq summary::-webkit-details-marker{display:none}.fq .pl{transition:transform .25s}.fq[open] .pl{transform:rotate(45deg)}
+.fi{width:100%;box-sizing:border-box;min-height:52px;padding:12px 16px;border:1.5px solid #C9D6EA;border-radius:14px;font:500 16px Montserrat,sans-serif;color:#12306B;background:#FFFFFF}.fi:focus{outline:3px solid #F0C24F;border-color:#12306B}
+.mb{display:none}
+section[id]{scroll-margin-top:96px}#prestations{scroll-margin-top:0}
+@container (max-width:1000px){.nl{display:none!important}.sk{inset:auto!important;left:-96cqw!important;top:-40cqw!important;width:229cqw!important;height:auto!important;aspect-ratio:1440/860}.hc{align-items:flex-start!important}}
+.ns{scrollbar-width:none;scroll-behavior:smooth}.ns::-webkit-scrollbar{display:none}
+@container (max-width:640px){.mb{display:flex}.ar{display:none}.hx{display:none!important}.hh{min-height:var(--vh,844px);padding:92px 14px 86px!important}.hw{flex:1;flex-direction:column-reverse!important;flex-wrap:nowrap!important;justify-content:space-between!important;align-items:stretch!important}.hc{flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:8px!important}.hcard{padding:22px!important;gap:14px!important;border-radius:28px!important}.hp{font-size:16px!important}.hcard h1{font-size:clamp(28px,9.2cqw,36px)!important}.hb{flex-direction:column}.hb>a{width:100%;min-height:52px;font-size:15px;padding:0 18px}.px{padding-left:20px!important;padding-right:20px!important}.pe{padding-left:10px!important;padding-right:10px!important}.ps{padding:56px 0 36px}.pt{padding-left:20px;padding-right:20px}.sx{padding-top:60px!important;padding-bottom:60px!important}.mc{flex-direction:row!important;align-items:center;gap:18px!important;padding:20px 22px!important}.mc .nu{font-size:60px!important;width:46px;flex:none;text-align:center}.mc h3{margin-top:0!important;font-size:21px!important}.rb{padding:0!important;width:44px;justify-content:center}}
+@media (hover:none){.sq{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</helmet>
+@@WRAP_OPEN@@<div class="rt" ref="{{setRoot}}" style="background:#FFFFFF;color:#12306B;font-family:Montserrat,'Trebuchet MS',Verdana,sans-serif;font-size:17px;line-height:1.55">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="cps">
+<path class="ac" d="M354 15C300 -22 190 -26 132 112C190 -2 300 -6 354 23Z"></path>
+<g transform="translate(78 -30)"><path class="cc" d="M112 78H138V107L112 124ZM142 54H172V86L142 105ZM176 66H200V93L180 81L176 83ZM204 90H226V110L204 96Z"></path><path d="M104 138L180 90L256 138" style="fill:none;stroke:currentColor;stroke-width:9;stroke-linejoin:round;stroke-linecap:round"></path><path class="ac" d="M173 116h14v14h-14z"></path></g>
+<g transform="translate(352 15) scale(.68) translate(-412 -80)"><path class="cc" d="M420 240Q412 240 412 230V158Q412 136 432 128H476Q496 136 496 158V230Q496 240 488 240ZM454 160C464 176 470 184 470 192A16 16 0 0 1 438 192C438 184 444 176 454 160ZM441 110H467V128H441ZM434 110V92Q434 82 444 82H480Q490 82 490 92V110ZM414 80H434V92H414Z" style="fill-rule:evenodd"></path><path d="M440 110Q428 118 426 126" style="fill:none;stroke:currentColor;stroke-width:6;stroke-linecap:round"></path></g>
+</g>
+<path id="cst" d="M0 -10Q0 0 10 0Q0 0 0 10Q0 0 -10 0Q0 0 0 -10Z"></path>
+<path id="rbp" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"></path>
+</defs></svg>
+
+<div class="nv" ref="{{setNav}}" style="position:sticky;top:0;z-index:30;height:0">
+<div class="sp" ref="{{setSp}}" aria-hidden="true"></div>
+<nav class="nb gn fb" aria-label="Navigation principale" style="position:relative;top:16px;width:calc(100% - 40px);max-width:1280px;box-sizing:border-box;margin:0 auto;border-radius:999px;padding:8px 10px 8px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<a href="#haut" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#12306B"><svg viewBox="124 -16 336 146" aria-hidden="true" style="width:74px;height:auto"><use href="#cps"></use></svg><span style="display:flex;flex-direction:column;line-height:1"><span style="font-size:21px;font-weight:800;font-style:italic">FIMAT</span><span style="font-size:12px;font-weight:700;font-style:italic;color:#96690B">Service</span></span></a>
+<div class="nl" style="display:flex;gap:30px;font-size:15px;font-weight:500"><a href="#prestations" style="color:#12306B;text-decoration:none">Prestations</a><a href="#methode" style="color:#12306B;text-decoration:none">Méthode</a><a href="#engagements" style="color:#12306B;text-decoration:none">Engagements</a><a href="#questions" style="color:#12306B;text-decoration:none">Questions</a></div>
+<div style="display:flex;align-items:center;gap:16px"><a class="nl" href="#devis" style="font-weight:700;color:#12306B;text-decoration:none;font-size:15px">[Téléphone]</a><a class="bg" href="#devis" style="min-height:46px;padding:0 22px;font-size:15px">Devis gratuit</a></div>
+</nav>
+</div>
+
+<header id="haut" class="hh" ref="{{setHero}}" onPointerMove="{{wipe}}" onPointerLeave="{{leave}}" style="position:relative;box-sizing:border-box;padding:112px 20px 28px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:#12306B">
+<svg class="sk" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%">@@SKYLINE@@</svg>
+<canvas ref="{{setCv}}" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y"></canvas>
+<div class="sq" ref="{{setSq}}" aria-hidden="true"></div>
+<div class="hw" style="position:relative;z-index:2;width:100%;max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap-reverse;align-items:flex-start;justify-content:space-between;gap:20px">
+<div class="fd gd hcard" style="animation-delay:.15s;border-radius:36px;padding:clamp(24px,3.2cqw,46px);max-width:690px;box-sizing:border-box;display:flex;flex-direction:column;gap:22px;color:#FFFFFF">
+<span class="k" style="color:#F0C24F"><span class="hx">Nettoyage professionnel · </span>[Ville et alentours]</span>
+<h1 style="margin:0;font-weight:800;font-style:italic;line-height:1.04;letter-spacing:-.02em;font-size:clamp(36px,4.6cqw,66px)"><span class="lm"><span class="ln" style="animation-delay:.45s">La propreté</span></span><span class="lm"><span class="ln" style="animation-delay:.57s">de vos espaces,</span></span><span class="lm"><span class="ln" style="animation-delay:.69s;color:#F0C24F">notre signature</span></span><span class="lm"><span class="ln" style="animation-delay:.81s;color:#F0C24F">d'excellence.</span></span><svg viewBox="0 0 420 26" preserveAspectRatio="none" aria-hidden="true" style="display:block;width:min(420px,82%);height:20px;margin-top:8px"><path d="M4 20C110 2 290 0 416 12" pathLength="1" class="dw" style="fill:none;stroke:#F0C24F;stroke-width:5;stroke-linecap:round;animation-delay:1.6s"></path></svg></h1>
+<p class="hp" style="margin:0;font-size:18px;color:#D5E0F5">Bureaux, copropriétés, commerces, maisons et appartements : un entretien minutieux, contrôlé après chaque passage.</p>
+<div class="hb" style="display:flex;flex-wrap:wrap;gap:12px"><a class="bg" href="#devis">Demander un devis gratuit<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a class="gh gw1 hx" href="#prestations">Nos prestations</a></div>
+</div>
+<div class="fd hc" style="animation-delay:1.9s;display:flex;flex-direction:column;align-items:flex-end;gap:10px">
+<div aria-live="polite" style="display:flex;align-items:center;gap:12px;background:rgba(8,26,68,.86);color:#FFFFFF;border-radius:999px;padding:8px 20px 8px 8px;font-size:15px;font-weight:500">
+<svg viewBox="0 0 40 40" aria-hidden="true" style="width:40px;height:40px;flex:none;transform:rotate(-90deg)"><circle cx="20" cy="20" r="15" style="fill:none;stroke:rgba(255,255,255,.25);stroke-width:4"></circle><circle cx="20" cy="20" r="15" pathLength="100" style="fill:none;stroke:#F0C24F;stroke-width:4;stroke-linecap:round;stroke-dasharray:100;transition:stroke-dashoffset .4s;stroke-dashoffset:{{off}}"></circle></svg>
+<sc-if value="{{notClean}}" hint-placeholder-val="{{ true }}"><span>Vitre nettoyée à <strong style="color:#F0C24F">{{pct}} %</strong></span></sc-if>
+<sc-if value="{{clean}}" hint-placeholder-val="{{ false }}"><span class="fd" style="font-weight:700;color:#F0C24F">Impeccable. C'est notre métier.</span></sc-if>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:10px">
+<span class="hx" style="display:flex;align-items:center;gap:10px;background:rgba(8,26,68,.86);color:#FFFFFF;border-radius:999px;padding:11px 18px;font-size:14px;font-weight:500"><svg viewBox="0 0 24 24" class="ic bob" aria-hidden="true" style="color:#F0C24F"><path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V10M11 9.5V4.5a1.5 1.5 0 0 1 3 0V10M14 6.5a1.5 1.5 0 0 1 3 0V11M17 9a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.4L4 14.5a1.5 1.5 0 0 1 2.6-1.5L8 15"></path></svg>Essuyez la vitre à la souris ou au doigt</span>
+<button type="button" class="rb" aria-label="Réembuer la vitre" onClick="{{refog}}"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" style="width:18px;height:18px"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"></path></svg><span class="hx" aria-hidden="true">Réembuer</span></button>
+</div>
+</div>
+</div>
+</header>
+
+<div aria-hidden="true" style="overflow:hidden;padding:20px 0;background:#0B1F4D;color:#FFFFFF"><div class="mq" style="display:flex;width:max-content;font-weight:800;font-style:italic;font-size:22px;white-space:nowrap">@@MARQUEE@@</div></div>
+
+<section class="px" style="position:relative;max-width:1280px;margin:0 auto;padding:clamp(72px,10cqw,140px) 32px clamp(40px,5cqw,72px);box-sizing:border-box;display:flex;flex-direction:column;gap:24px">
+<svg class="nl" viewBox="0 0 200 200" aria-hidden="true" style="display:block;position:absolute;right:32px;top:clamp(48px,6cqw,84px);width:150px;height:150px"><g class="rot"><text textLength="452" style="font-size:15px;font-weight:700;letter-spacing:.16em;fill:#12306B"><textPath href="#rbp">MINUTIE · SÉRÉNITÉ · EXCELLENCE · </textPath></text></g><use href="#cst" transform="translate(100 100) scale(2.8)" style="fill:#D9A21B"></use></svg>
+<span class="k" style="color:#1D4FB3">Notre conviction</span>
+<p style="margin:0;max-width:1040px;font-size:clamp(30px,5cqw,74px);font-weight:800;font-style:italic;line-height:1.1;letter-spacing:-.025em"><span class="wd">Un</span> <span class="wd">lieu</span> <span class="wd">propre</span> <span class="wd">ne</span> <span class="wd">se</span> <span class="wd">remarque</span> <span class="wd">pas.</span> <span class="wd" style="color:#B07D12">Un</span> <span class="wd" style="color:#B07D12">lieu</span> <span class="wd" style="color:#B07D12">impeccable,</span> <span class="wd" style="color:#B07D12">si.</span></p>
+</section>
+
+<section id="prestations" ref="{{setPin}}" style="position:relative">
+<div class="ps" ref="{{setStick}}">
+<div class="px" style="width:100%;max-width:1280px;margin:0 auto;padding:0 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px">
+<div style="display:flex;flex-direction:column;gap:10px"><span class="k" style="color:#1D4FB3">Prestations</span><h2 class="h">Cinq savoir-faire, un seul niveau de finition</h2></div>
+<div style="display:flex;align-items:center;gap:16px;font-weight:700"><span style="font-size:15px;color:#4A5A78;font-weight:500"><span class="h2p">Continuez à défiler</span><span class="h2f">Faites glisser</span></span><span aria-hidden="true" style="font-style:italic;font-weight:800;font-size:22px"><span style="color:#B07D12">{{siLabel}}</span> / 05</span></div>
+</div>
+<div class="pt" ref="{{setTrack}}" onScroll="{{trk}}"><div class="pi" ref="{{setInner}}">
+@@CARDS@@
+</div></div>
+<div aria-hidden="true" style="width:calc(100% - 64px);max-width:1216px;margin:0 auto;height:3px;border-radius:3px;background:#DCEEFB;overflow:hidden"><div ref="{{setBar}}" style="height:100%;background:#D9A21B;transform-origin:left;transform:scaleX(0)"></div></div>
+</div>
+</section>
+
+<section id="methode" class="px" style="max-width:1280px;margin:0 auto;padding:clamp(48px,7cqw,104px) 32px clamp(64px,8cqw,110px);box-sizing:border-box;display:flex;flex-direction:column;gap:40px">
+<div class="rv" style="display:flex;flex-direction:column;gap:12px"><span class="k" style="color:#1D4FB3">Méthode</span><h2 class="h">Quatre étapes, aucune surprise</h2></div>
+<div style="display:flex;flex-direction:column;gap:22px">
+<div aria-hidden="true" style="height:3px;background:#DCEEFB;border-radius:3px;overflow:hidden"><div class="gl" style="height:100%;background:#D9A21B;transform-origin:left"></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:16px">
+<div class="mc rv" style="background:#F2F7FE;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><span class="nu" aria-hidden="true" style="font-size:88px;font-weight:800;font-style:italic;line-height:.9;color:#B9D2F4">1</span><div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:10px 0 0;font-size:24px;font-weight:800;font-style:italic">La visite</h3><p style="margin:0;color:#4A5A78">Nous venons voir les lieux et écouter vos attentes.</p></div></div>
+<div class="mc rv" style="background:#F2F7FE;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><span class="nu" aria-hidden="true" style="font-size:88px;font-weight:800;font-style:italic;line-height:.9;color:#B9D2F4">2</span><div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:10px 0 0;font-size:24px;font-weight:800;font-style:italic">Le devis</h3><p style="margin:0;color:#4A5A78">Vous recevez un devis détaillé, gratuit et sans engagement.</p></div></div>
+<div class="mc rv" style="background:#F2F7FE;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><span class="nu" aria-hidden="true" style="font-size:88px;font-weight:800;font-style:italic;line-height:.9;color:#B9D2F4">3</span><div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:10px 0 0;font-size:24px;font-weight:800;font-style:italic">L'intervention</h3><p style="margin:0;color:#4A5A78">Une équipe identifiée intervient selon le planning convenu.</p></div></div>
+<div class="mc rv" style="background:#FBF3DC;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:8px"><span class="nu" aria-hidden="true" style="font-size:88px;font-weight:800;font-style:italic;line-height:.9;color:#E3BC55">4</span><div style="display:flex;flex-direction:column;gap:8px"><h3 style="margin:10px 0 0;font-size:24px;font-weight:800;font-style:italic">Le contrôle</h3><p style="margin:0;color:#4A5A78">Chaque passage est vérifié. Un écart ? Nous revenons le corriger.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="engagements" class="pe" style="padding:0 20px 24px">
+<div class="eg" ref="{{setEg}}" onPointerMove="{{glow}}" style="max-width:1320px;margin:0 auto;background:#0B1F4D;color:#FFFFFF;border-radius:44px;padding:clamp(40px,6cqw,84px) clamp(24px,4cqw,56px);box-sizing:border-box;position:relative;overflow:hidden;display:flex;flex-direction:column;gap:40px">
+<div class="ga" aria-hidden="true"></div>
+<div class="gw" ref="{{setGw}}" aria-hidden="true"></div>
+<div class="rv" style="position:relative;display:flex;flex-direction:column;gap:14px;max-width:900px"><span class="k" style="color:#F0C24F">Engagements</span><h2 class="h">Nos engagements, noir sur blanc</h2><p style="margin:0;color:#D5E0F5">Ce que nous promettons est écrit sur votre devis. Pas de superlatifs, des faits vérifiables.</p></div>
+<div class="bn" style="position:relative">
+<div class="gt b2 br2 rv" style="border-radius:28px;padding:clamp(24px,2.6cqw,36px);display:flex;flex-direction:column;justify-content:space-between;gap:28px">
+<div style="display:flex;flex-direction:column;gap:10px"><span class="k" style="color:#F0C24F">Contrôle qualité</span><h3 style="margin:0;font-size:clamp(24px,2.6cqw,36px);font-weight:800;font-style:italic;line-height:1.1">Chaque passage est vérifié, point par point.</h3></div>
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-weight:600">
+<li style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border-radius:16px;padding:12px 16px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:26px;height:26px;flex:none"><circle cx="12" cy="12" r="10" style="fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.6"></circle><path class="ck" d="M7 12.5l3.5 3.5L17 9" pathLength="1" style="fill:none;stroke:#F0C24F;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"></path></svg>Sols et circulations</li>
+<li style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border-radius:16px;padding:12px 16px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:26px;height:26px;flex:none"><circle cx="12" cy="12" r="10" style="fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.6"></circle><path class="ck" d="M7 12.5l3.5 3.5L17 9" pathLength="1" style="fill:none;stroke:#F0C24F;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;animation-delay:.6s"></path></svg>Surfaces et poignées</li>
+<li style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border-radius:16px;padding:12px 16px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:26px;height:26px;flex:none"><circle cx="12" cy="12" r="10" style="fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.6"></circle><path class="ck" d="M7 12.5l3.5 3.5L17 9" pathLength="1" style="fill:none;stroke:#F0C24F;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;animation-delay:1.2s"></path></svg>Sanitaires</li>
+<li style="display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border-radius:16px;padding:12px 16px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:26px;height:26px;flex:none"><circle cx="12" cy="12" r="10" style="fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.6"></circle><path class="ck" d="M7 12.5l3.5 3.5L17 9" pathLength="1" style="fill:none;stroke:#F0C24F;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;animation-delay:1.8s"></path></svg>Vitres et miroirs</li>
+</ul>
+<span style="font-size:14px;color:#AFC0E4">Exemple de points de contrôle, à adapter à vos lieux.</span>
+</div>
+<div class="gt rv" style="border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:8px"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" style="width:30px;height:30px;color:#F0C24F"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"></path></svg><strong style="font-size:20px">Devis gratuit</strong><span style="color:#D5E0F5;font-size:16px">Détaillé, sans engagement. Réponse sous [délai à préciser].</span></div>
+<div class="gt rv" style="border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:8px"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" style="width:30px;height:30px;color:#F0C24F"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path></svg><strong style="font-size:20px">Entreprise assurée</strong><span style="color:#D5E0F5;font-size:16px">[Assurance responsabilité civile professionnelle : à confirmer]</span></div>
+<div class="gt rv" style="border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:8px"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" style="width:30px;height:30px;color:#F0C24F"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"></path></svg><strong style="font-size:20px">Garantie</strong><span style="color:#D5E0F5;font-size:16px">[À définir avec vous, par exemple une reprise sans frais]</span></div>
+<div class="gt rv" style="border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:10px"><strong style="font-size:20px">En chiffres</strong><span style="display:flex;flex-wrap:wrap;gap:8px"><span style="border:1px dashed rgba(255,255,255,.5);border-radius:12px;padding:6px 10px;font-size:14px">[Année de création]</span><span style="border:1px dashed rgba(255,255,255,.5);border-radius:12px;padding:6px 10px;font-size:14px">[Clients accompagnés]</span><span style="border:1px dashed rgba(255,255,255,.5);border-radius:12px;padding:6px 10px;font-size:14px">[Avis Google]</span></span><span style="font-size:14px;color:#AFC0E4">À compléter avec vos données réelles.</span></div>
+</div>
+</div>
+</section>
+
+<section id="questions" class="px sx" style="max-width:880px;margin:0 auto;padding:96px 32px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px">
+<div class="rv" style="display:flex;flex-direction:column;gap:12px"><span class="k" style="color:#1D4FB3">Questions fréquentes</span><h2 class="h">Vous vous demandez peut-être</h2></div>
+<div>
+<details class="fq" open><summary>Le devis est-il gratuit ?<svg viewBox="0 0 24 24" class="ic pl" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p style="margin:12px 0 0;color:#4A5A78">Oui. Il est gratuit, détaillé et sans engagement.</p></details>
+<details class="fq"><summary>Comment se passe la première intervention ?<svg viewBox="0 0 24 24" class="ic pl" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p style="margin:12px 0 0;color:#4A5A78">Nous visitons les lieux, établissons un devis détaillé, puis planifions le premier passage avec vous.</p></details>
+<details class="fq"><summary>Dans quelles villes intervenez-vous ?<svg viewBox="0 0 24 24" class="ic pl" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p style="margin:12px 0 0;color:#4A5A78">[Zone d'intervention à préciser]</p></details>
+<details class="fq"><summary>Fournissez-vous le matériel et les produits ?<svg viewBox="0 0 24 24" class="ic pl" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p style="margin:12px 0 0;color:#4A5A78">[Réponse à préciser]</p></details>
+<details class="fq"><summary>Êtes-vous assurés ?<svg viewBox="0 0 24 24" class="ic pl" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></summary><p style="margin:12px 0 0;color:#4A5A78">[Assurance à préciser]</p></details>
+</div>
+</section>
+
+<section id="devis" class="pe" style="padding:0 20px 24px">
+<div style="max-width:1320px;margin:0 auto;background:#DCEEFB;border-radius:44px;padding:clamp(32px,5cqw,72px) clamp(20px,4cqw,56px);box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(400px,100%),1fr));gap:44px;align-items:center">
+<div class="rv" style="display:flex;flex-direction:column;gap:18px"><span class="k" style="color:#1D4FB3">Devis gratuit</span><h2 style="margin:0;font-weight:800;font-style:italic;line-height:1.02;letter-spacing:-.02em;font-size:clamp(36px,5.4cqw,78px)">Votre devis en trois choix.</h2><p style="margin:0;color:#33456B;max-width:440px">Trois réponses, deux coordonnées : nous vous rappelons sous [délai].</p><div style="display:flex;flex-wrap:wrap;gap:12px"><a class="gh" href="#devis"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"></path></svg>[Téléphone]</a><a class="gh" href="#devis">WhatsApp [numéro]</a></div></div>
+<div class="rv" style="background:#FFFFFF;border-radius:32px;padding:clamp(22px,2.6cqw,34px);box-shadow:0 24px 60px rgba(8,26,68,.14);display:flex;flex-direction:column;gap:20px">
+<div aria-hidden="true" style="height:4px;border-radius:4px;background:#DCEEFB;overflow:hidden"><div style="height:100%;background:#D9A21B;transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1);transform:scaleX({{prog}})"></div></div>
+<fieldset style="margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:10px"><legend style="padding:0;margin-bottom:10px;font-size:15px;font-weight:700"><span style="color:#96690B;font-style:italic;font-weight:800">1.</span> Vous êtes</legend><div style="display:flex;flex-wrap:wrap;gap:8px">
+<button type="button" class="ch" aria-pressed="{{w1}}" onClick="{{hw1}}">Une entreprise</button><button type="button" class="ch" aria-pressed="{{w2}}" onClick="{{hw2}}">Un syndic</button><button type="button" class="ch" aria-pressed="{{w3}}" onClick="{{hw3}}">Un particulier</button><button type="button" class="ch" aria-pressed="{{w4}}" onClick="{{hw4}}">Un commerce ou un hôtel</button>
+</div></fieldset>
+<fieldset style="margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:10px"><legend style="padding:0;margin-bottom:10px;font-size:15px;font-weight:700"><span style="color:#96690B;font-style:italic;font-weight:800">2.</span> Votre besoin</legend><div style="display:flex;flex-wrap:wrap;gap:8px">
+<button type="button" class="ch" aria-pressed="{{p1}}" onClick="{{hp1}}">Bureaux</button><button type="button" class="ch" aria-pressed="{{p2}}" onClick="{{hp2}}">Copropriété</button><button type="button" class="ch" aria-pressed="{{p3}}" onClick="{{hp3}}">Vitres</button><button type="button" class="ch" aria-pressed="{{p4}}" onClick="{{hp4}}">Maison ou appartement</button><button type="button" class="ch" aria-pressed="{{p5}}" onClick="{{hp5}}">Fin de chantier</button>
+</div></fieldset>
+<fieldset style="margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:10px"><legend style="padding:0;margin-bottom:10px;font-size:15px;font-weight:700"><span style="color:#96690B;font-style:italic;font-weight:800">3.</span> La fréquence</legend><div style="display:flex;flex-wrap:wrap;gap:8px">
+<button type="button" class="ch" aria-pressed="{{f1}}" onClick="{{hf1}}">Ponctuel</button><button type="button" class="ch" aria-pressed="{{f2}}" onClick="{{hf2}}">Chaque semaine</button><button type="button" class="ch" aria-pressed="{{f3}}" onClick="{{hf3}}">Plusieurs fois par semaine</button><button type="button" class="ch" aria-pressed="{{f4}}" onClick="{{hf4}}">Tous les jours</button>
+</div></fieldset>
+<p aria-live="polite" style="margin:0;background:#F2F7FE;border-radius:16px;padding:14px 16px;font-size:15px;color:#33456B"><strong style="color:#12306B">Votre demande :</strong> {{sWho}} · {{sWhat}} · {{sFreq}}</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:12px">
+<div style="display:flex;flex-direction:column;gap:6px"><label for="d1" style="font-size:15px;font-weight:700">Votre nom</label><input id="d1" class="fi" type="text" autocomplete="name"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="d2" style="font-size:15px;font-weight:700">Téléphone</label><input id="d2" class="fi" type="tel" autocomplete="tel"></div>
+</div>
+<button type="button" class="bg" style="width:100%;background:#12306B;color:#FFFFFF">Envoyer ma demande<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+<span style="font-size:13.5px;color:#4A5A78">Vos coordonnées servent uniquement à répondre à votre demande.</span>
+</div>
+</div>
+</section>
+
+<footer style="background:#0B1F4D;color:#D5E0F5;padding:56px 32px 0;overflow:hidden;margin-top:24px">
+<div style="max-width:1256px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:36px;font-size:15px">
+<div style="display:flex;flex-direction:column;gap:14px"><div style="display:flex;align-items:center;gap:10px;color:#FFFFFF"><svg viewBox="124 -16 336 146" aria-hidden="true" style="width:84px;height:auto"><use href="#cps"></use></svg><span style="display:flex;flex-direction:column;line-height:1"><span style="font-size:22px;font-weight:800;font-style:italic">FIMAT</span><span style="font-size:13px;font-weight:700;font-style:italic;color:#F0C24F">Service</span></span></div><span style="font-style:italic">La propreté de vos espaces, notre signature d'excellence.</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><strong style="color:#FFFFFF">Prestations</strong><a href="#prestations" style="color:#D5E0F5;text-decoration:none">Bureaux et locaux professionnels</a><a href="#prestations" style="color:#D5E0F5;text-decoration:none">Bâtiments et copropriétés</a><a href="#prestations" style="color:#D5E0F5;text-decoration:none">Vitres et surfaces</a><a href="#prestations" style="color:#D5E0F5;text-decoration:none">Maisons et appartements</a><a href="#prestations" style="color:#D5E0F5;text-decoration:none">Après travaux et fin de chantier</a></div>
+<div style="display:flex;flex-direction:column;gap:8px"><strong style="color:#FFFFFF">Zone d'intervention</strong><span>[Ville] et alentours</span><span>[Commune 1] · [Commune 2]</span><span>[Commune 3] · [Commune 4]</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><strong style="color:#FFFFFF">Contact</strong><span>[Téléphone]</span><span>[E-mail]</span><span>[Adresse]</span><span>[Horaires]</span></div>
+</div>
+<div style="max-width:1256px;margin:36px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;font-size:14px"><span>© 2026 FIMAT Service · SIRET [numéro]</span><span style="display:flex;gap:20px"><a href="#haut" style="color:#D5E0F5">Mentions légales</a><a href="#haut" style="color:#D5E0F5">Confidentialité</a></span></div>
+<div aria-hidden="true" style="margin:28px auto 0;font-size:clamp(90px,25cqw,380px);font-weight:800;font-style:italic;line-height:.76;letter-spacing:-.02em;color:rgba(240,194,79,.13);white-space:nowrap;text-align:center">FIMAT</div>
+</footer>
+
+<div class="mb" style="position:sticky;bottom:12px;z-index:20;margin:0 12px;background:#FFFFFF;border-radius:999px;box-shadow:0 10px 30px rgba(8,26,68,.3);padding:6px;gap:6px">
+<a href="#devis" style="flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700;font-size:15px;color:#12306B;text-decoration:none">Appeler</a>
+<a href="#devis" style="flex:1.4;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700;font-size:15px;background:#F0C24F;color:#0B1F4D;text-decoration:none">Devis gratuit</a>
+<a href="#devis" style="flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700;font-size:15px;color:#12306B;text-decoration:none">WhatsApp</a>
+</div>
+</div>@@WRAP_CLOSE@@
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":@@WIDTH@@,"height":@@HEIGHT@@}}'>
+class Component extends DCLogic {
+  componentDidMount() { this.fogInit(); this.loop(); }
+  componentWillUnmount() { this.dead = true; if (this.ro) this.ro.disconnect(); if (this.raf) cancelAnimationFrame(this.raf); if (this.lraf) cancelAnimationFrame(this.lraf); }
+  renderVals() {
+    var self = this, st = this.state || {};
+    if (!this.fn) {
+      var f = this.fn = {};
+      ['Cv', 'Root', 'Scroll', 'Hero', 'Sq', 'Nav', 'Sp', 'Pin', 'Stick', 'Track', 'Inner', 'Bar', 'Eg', 'Gw'].forEach(function (k) {
+        f['set' + k] = function (el) { self['el' + k] = el; if (k === 'Cv' && el) setTimeout(function () { self.fogInit(); }, 0); };
+      });
+      f.wipe = function (e) { self.fogWipe(e); self.ptr(e); };
+      f.leave = function () { var h = self.elHero; if (h) { h.classList.remove('on'); h.style.setProperty('--mx', '0'); h.style.setProperty('--my', '0'); } self.last = null; };
+      f.glow = function (e) { var g = self.elGw, b = self.elEg; if (!g || !b) return; var r = b.getBoundingClientRect(); g.style.transform = 'translate3d(' + (e.clientX - r.left).toFixed(0) + 'px,' + (e.clientY - r.top).toFixed(0) + 'px,0)'; };
+      f.trk = function () { self.trackScroll(); };
+      f.refog = function () { if (!self.fw) return; self.fogPaint(); self.fogAuto(); self.setState({ pct: 0 }); };
+      var pick = function (key, n) { return function () { if ((self.state || {})[key] !== n) { var o = {}; o[key] = n; self.setState(o); } }; };
+      [1, 2, 3, 4, 5].forEach(function (n) { f['q' + n] = pick('what', n); f['hp' + n] = pick('what', n); });
+      [1, 2, 3, 4].forEach(function (n) { f['hw' + n] = pick('who', n); f['hf' + n] = pick('freq', n); });
+    }
+    var WHO = ['profil à préciser', 'Entreprise', 'Syndic', 'Particulier', 'Commerce ou hôtel'];
+    var WHAT = ['besoin à préciser', 'Bureaux', 'Copropriété', 'Vitres', 'Maison ou appartement', 'Fin de chantier'];
+    var FREQ = ['fréquence à préciser', 'Ponctuel', 'Chaque semaine', 'Plusieurs fois par semaine', 'Tous les jours'];
+    var pct = st.pct || 0, who = st.who || 0, what = st.what || 0, freq = st.freq || 0;
+    var v = {
+      pct: pct, off: 100 - pct, clean: pct >= 100, notClean: pct < 100, siLabel: '0' + (st.si || 1),
+      sWho: WHO[who], sWhat: WHAT[what], sFreq: FREQ[freq], prog: ((who ? 1 : 0) + (what ? 1 : 0) + (freq ? 1 : 0)) / 3
+    };
+    var k;
+    for (k in this.fn) v[k] = this.fn[k];
+    [1, 2, 3, 4].forEach(function (n) { v['w' + n] = who === n; v['f' + n] = freq === n; });
+    [1, 2, 3, 4, 5].forEach(function (n) { v['p' + n] = what === n; });
+    return v;
+  }
+  loop() {
+    var self = this, n = 0;
+    var tick = function () { if (self.dead) return; self.frame(n++); self.lraf = requestAnimationFrame(tick); };
+    this.lraf = requestAnimationFrame(tick);
+  }
+  frame(n) {
+    var root = this.elRoot; if (!root) return;
+    var sc = this.elScroll || null;
+    var vh = sc ? sc.clientHeight : window.innerHeight, vw = root.clientWidth;
+    var still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var real = vh <= 1500 && !still, pin = real && vw >= 700;
+    var steady = vw === this.vw && real === this.real && Math.abs(vh - (this.vh || 0)) < 130;
+    if (!steady || pin !== this.pin) { this.real = real; this.pin = pin; this.vh = vh; this.vw = vw; this.layout(); }
+    if (this.dirty && n % 10 === 0) { this.dirty = false; this.fogMeasure(); }
+    if (!real) return;
+    var y = sc ? sc.scrollTop : (window.scrollY || document.documentElement.scrollTop || 0);
+    if (pin && this.elPin && this.travel > 0) {
+      var top = this.elPin.getBoundingClientRect().top - (sc ? sc.getBoundingClientRect().top : 0);
+      var p = Math.max(0, Math.min(1, -top / this.travel));
+      if (p !== this.pp) {
+        this.pp = p;
+        if (this.elInner) this.elInner.style.transform = 'translate3d(' + (-p * this.travel).toFixed(1) + 'px,0,0)';
+        this.progress(p);
+      }
+    }
+    if (y !== this.ly) {
+      var d = y - (this.ly || 0), nav = this.elNav;
+      if (nav) { if (y < 240 || d < -3) nav.classList.remove('hd'); else if (d > 3) nav.classList.add('hd'); }
+      var max = (sc ? sc.scrollHeight : document.documentElement.scrollHeight) - vh;
+      if (this.elSp) this.elSp.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0).toFixed(4) + ')';
+      this.ly = y;
+    }
+  }
+  progress(p) {
+    if (this.elBar) this.elBar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    var si = Math.round(p * 4) + 1;
+    if (si !== ((this.state || {}).si || 1)) this.setState({ si: si });
+  }
+  trackScroll() {
+    var t = this.elTrack; if (!t || this.pin) return;
+    var max = t.scrollWidth - t.clientWidth;
+    this.progress(max > 0 ? Math.max(0, Math.min(1, t.scrollLeft / max)) : 0);
+  }
+  layout() {
+    var root = this.elRoot, real = this.real, pin = this.pin;
+    root.classList.toggle('pin', pin);
+    if (real) root.style.setProperty('--vh', Math.max(700, Math.min(this.vh, 1100)) + 'px'); else root.style.removeProperty('--vh');
+    this.pp = -1; this.travel = 0;
+    if (!this.elPin) return;
+    if (pin && this.elTrack && this.elInner && this.elStick) {
+      this.elTrack.scrollLeft = 0;
+      var pad = parseFloat(window.getComputedStyle(this.elTrack).paddingLeft) || 0;
+      this.travel = Math.max(0, this.elInner.offsetWidth + 2 * pad - this.elTrack.clientWidth);
+      this.elPin.style.height = (this.elStick.offsetHeight + this.travel) + 'px';
+    } else {
+      this.elPin.style.height = '';
+      if (this.elInner) this.elInner.style.transform = '';
+      if (!real && this.elNav) this.elNav.classList.remove('hd');
+      this.trackScroll();
+    }
+  }
+  ptr(e) {
+    var h = this.elHero; if (!h) return;
+    var r = h.getBoundingClientRect(); if (!r.width || !r.height) return;
+    h.style.setProperty('--mx', (((e.clientX - r.left) / r.width - 0.5) * 2).toFixed(3));
+    h.style.setProperty('--my', (((e.clientY - r.top) / r.height - 0.5) * 2).toFixed(3));
+    var sq = this.elSq; if (!sq) return;
+    h.classList.toggle('on', e.pointerType !== 'touch' && e.target === this.elCv);
+    sq.style.transform = 'translate3d(' + (e.clientX - r.left).toFixed(1) + 'px,' + (e.clientY - r.top).toFixed(1) + 'px,0)';
+  }
+  fogInit() {
+    var self = this, cv = this.elCv;
+    if (!cv || !cv.getContext || this.fogOn) return;
+    this.fogOn = true;
+    var size = function () {
+      var r = cv.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      var d = Math.min(window.devicePixelRatio || 1, 2);
+      var w = Math.round(r.width * d), h = Math.round(r.height * d);
+      if (w === self.fw && Math.abs(h - (self.fh || 0)) < 140 * d) return;
+      self.fw = w; self.fh = h; self.fd = d; cv.width = w; cv.height = h;
+      self.fogPaint(); self.fogAuto();
+    };
+    size();
+    if (window.ResizeObserver) { this.ro = new ResizeObserver(function () { size(); }); this.ro.observe(cv); }
+  }
+  fogPaint() {
+    var cv = this.elCv, c = cv.getContext('2d'), w = cv.width, h = cv.height, d = this.fd, i;
+    c.globalCompositeOperation = 'source-over';
+    c.clearRect(0, 0, w, h);
+    c.fillStyle = 'rgba(214,224,238,0.9)';
+    c.fillRect(0, 0, w, h);
+    var seed = 11, rnd = function () { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    for (i = 0; i < 60; i++) {
+      var x = rnd() * w, sw = (6 + rnd() * 30) * d;
+      c.fillStyle = 'rgba(255,255,255,' + (0.015 + rnd() * 0.03) + ')';
+      c.fillRect(x, 0, sw, h);
+    }
+    for (i = 0; i < 170; i++) {
+      var dx = rnd() * w, dy = rnd() * h, r = (1.2 + rnd() * 3.6) * d;
+      c.beginPath(); c.arc(dx, dy, r, 0, 6.2832);
+      c.fillStyle = 'rgba(120,150,190,0.28)'; c.fill();
+      c.beginPath(); c.arc(dx - r * 0.3, dy - r * 0.3, r * 0.4, 0, 6.2832);
+      c.fillStyle = 'rgba(255,255,255,0.75)'; c.fill();
+    }
+    this.last = null; this.done = false;
+  }
+  fogErase(x, y, r) {
+    var c = this.elCv.getContext('2d');
+    var g = c.createRadialGradient(x, y, r * 0.35, x, y, r);
+    g.addColorStop(0, 'rgba(0,0,0,1)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+    c.globalCompositeOperation = 'destination-out';
+    c.fillStyle = g; c.beginPath(); c.arc(x, y, r, 0, 6.2832); c.fill();
+    this.dirty = true;
+  }
+  fogMeasure() {
+    var cv = this.elCv; if (!cv || !this.fw || this.done) return;
+    var m = this.mc || (this.mc = document.createElement('canvas'));
+    m.width = 48; m.height = 28;
+    var c = m.getContext('2d', { willReadFrequently: true });
+    c.clearRect(0, 0, 48, 28); c.drawImage(cv, 0, 0, 48, 28);
+    var px = c.getImageData(0, 0, 48, 28).data, s = 0, i;
+    for (i = 3; i < px.length; i += 4) s += px[i];
+    var clear = 1 - Math.min(1, s / (px.length / 4) / (255 * 0.9));
+    var pct = Math.max(0, Math.min(100, Math.round(clear * 100 / 0.9)));
+    if (pct >= 100) { this.done = true; cv.getContext('2d').clearRect(0, 0, cv.width, cv.height); }
+    if (pct !== ((this.state || {}).pct || 0)) this.setState({ pct: pct });
+  }
+  fogAuto() {
+    var self = this, w = this.fw, h = this.fh;
+    if (this.raf) cancelAnimationFrame(this.raf);
+    var p0 = [w * 0.36, h * 1.08], p1 = [w * 0.56, h * 0.2], p2 = [w * 1.06, h * 0.5], rad = h * 0.24;
+    if (w < h) { p0 = [w * -0.08, h * 0.3]; p1 = [w * 0.5, h * 0.0]; p2 = [w * 1.08, h * 0.26]; rad = h * 0.12; }
+    var pt = function (t) { var u = 1 - t; return [u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0], u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1]]; };
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var stroke = function (a, b) { for (var t = a; t <= b; t += 0.006) { var q = pt(t); self.fogErase(q[0], q[1], rad); } };
+    if (still) { stroke(0, 1); return; }
+    var start = null, done = 0, wait = 700, dur = 1500;
+    var step = function (ts) {
+      if (start === null) start = ts;
+      var k = Math.max(0, Math.min(1, (ts - start - wait) / dur));
+      var e = 1 - Math.pow(1 - k, 3);
+      if (e > done) { stroke(done, e); done = e; }
+      if (k < 1) self.raf = requestAnimationFrame(step);
+    };
+    this.raf = requestAnimationFrame(step);
+  }
+  fogWipe(e) {
+    var cv = this.elCv; if (!cv || !this.fw || this.done) return;
+    var r = cv.getBoundingClientRect(), d = this.fd;
+    var x = (e.clientX - r.left) * d, y = (e.clientY - r.top) * (r.height ? this.fh / r.height : d);
+    if (y < 0 || y > this.fh) return;
+    var rad = 74 * d, l = this.last;
+    if (l && Math.abs(l[0] - x) + Math.abs(l[1] - y) < 600 * d) {
+      var n = Math.max(1, Math.ceil(Math.hypot(x - l[0], y - l[1]) / (rad * 0.3)));
+      for (var i = 1; i <= n; i++) this.fogErase(l[0] + (x - l[0]) * i / n, l[1] + (y - l[1]) * i / n, rad);
+    } else { this.fogErase(x, y, rad); }
+    this.last = [x, y];
+  }
+}
+</script>
+</body>
+</html>

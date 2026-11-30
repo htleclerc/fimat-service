@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+dist/
+design-source/site-web/build/captures/
+design-source/site-web/build/preview*.html
