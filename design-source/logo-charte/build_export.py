@@ -9,7 +9,10 @@ import uharfbuzz as hb
 from PIL import Image
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(_HERE, "..", "..", "brand", "export")
+_ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+OUT = _ARGS[0] if _ARGS else os.path.join(_HERE, "..", "..", "brand", "export")
+# Voie 1 (décembre 2026) : la mention « NETTOYAGE · IMPORT-EXPORT » sous le logo. --sans-mention redonne la version d'origine.
+WITH_MENTION = "--sans-mention" not in sys.argv
 FDIR = os.environ.get("MONTSERRAT_DIR", os.path.join(_HERE, "fonts")) + os.sep
 VAR_I = FDIR + "Montserrat-Italic[wght].ttf"
 VAR_R = FDIR + "Montserrat[wght].ttf"
@@ -160,6 +163,12 @@ STAR_L = "M170 54Q170 62 178 62Q170 62 170 70Q170 62 162 62Q170 62 170 54Z"
 STARS_R = "M436 30Q436 39 445 39Q436 39 436 48Q436 39 427 39Q436 39 436 30ZM450 82Q450 87 455 87Q450 87 450 92Q450 87 445 87Q450 87 450 82Z"
 BT = 'transform="translate(352 15) scale(.68) translate(-412 -80)"'
 SLOGAN = "La propreté de vos espaces, notre signature d'excellence."
+MENTION = "NETTOYAGE · IMPORT-EXPORT"
+
+def mention(fill, x=280, y=322, size=15.5, tracking=.19):
+    if not WITH_MENTION:
+        return ""
+    return f'<path d="{text_d(MENTION, 700, size, x, y, anchor="middle", italic=False, tracking=tracking)}" fill="{fill}"/>'
 
 def city():
     return f"""<g transform="translate(78 -30)">
@@ -194,7 +203,7 @@ def logo_full(with_slogan):
 <path d="{STAR_L}{STARS_R}" fill="{GG}"/>
 <circle cx="330" cy="24" r="2" fill="{GG}"/><circle cx="300" cy="22" r="1.8" fill="{GG}"/><circle cx="182" cy="44" r="1.8" fill="{GG}"/><circle cx="150" cy="78" r="2" fill="{GG}"/>
 {name(NAVY, GG)}"""
-    return s + f'<path d="{SWOOSH}" fill="{GB}"/>' + (slogan_curved(NAVY) if with_slogan else "")
+    return s + f'<path d="{SWOOSH}" fill="{GB}"/>' + mention(NAVY) + (slogan_curved(NAVY) if with_slogan else "")
 
 def pic():
     return f'<path d="{ARC}" fill="{GG}"/>{city()}{bottle()}<path d="{STARS_R}" fill="{GG}"/>'
@@ -210,8 +219,8 @@ def cs(col, acc):
 <path d="M440 110Q428 118 426 126" fill="none" stroke="{col}" stroke-width="6" stroke-linecap="round"/>
 </g>"""
 
-def logo_simple(col, acc, with_slogan=False):
-    return f'<path d="{JET}" fill="{acc}"/>{cs(col, acc)}{name(col, acc)}' + (slogan_curved(col) if with_slogan else "")
+def logo_simple(col, acc, with_slogan=False, m=True):
+    return f'<path d="{JET}" fill="{acc}"/>{cs(col, acc)}{name(col, acc)}' + (mention(col) if m else "") + (slogan_curved(col) if with_slogan else "")
 
 def pic_simple(col, acc):
     return f'<path d="{ARC}" fill="{acc}"/>{cs(col, acc)}'
@@ -220,8 +229,9 @@ def horizontal(with_slogan=False):
     s = (f'<g transform="translate(-120 26)">{pic()}</g><path d="M350 22V150" fill="none" stroke="{GOLD}" stroke-width="2"/>'
          f'<path d="{text_d("FIMAT", 800, 72, 368, 98, length=240)}" fill="{NAVY}"/>'
          f'<path d="{text_d("Service", 700, 36, 370, 142)}" fill="{GG}"/>')
+    s += mention(NAVY, x=310, y=176, size=14, tracking=.3)
     if with_slogan:
-        s += f'<path d="{text_d(SLOGAN, 700, 20, 12, 198, length=596)}" fill="{NAVY}"/>'
+        s += f'<path d="{text_d(SLOGAN, 700, 20, 12, 222 if WITH_MENTION else 198, length=596)}" fill="{NAVY}"/>'
     return s
 
 def icon(rx):
@@ -240,22 +250,27 @@ def banner(with_slogan=True):
     # 1500x500, navy
     s = f'<rect width="1500" height="500" fill="{NAVY}"/>'
     if not with_slogan:
-        return s + f'<g transform="translate(406 80) scale(1.25)">{logo_simple(WHITE, GOLD)}</g>'
-    s += f'<g transform="translate(40 96) scale(1.02)">{logo_simple(WHITE, GOLD)}</g>'
-    s += f'<path d="{text_d("La propreté de vos espaces,", 500, 52, 1440, 228, anchor="end")}" fill="{WHITE}"/>'
-    s += f'<path d="{text_d("notre signature d’excellence.", 500, 52, 1440, 300, anchor="end")}" fill="#F0C24F"/>'
+        return s + f'<g transform="translate(406 {60 if WITH_MENTION else 80}) scale(1.25)">{logo_simple(WHITE, GOLD)}</g>'
+    s += f'<g transform="translate(40 96) scale(1.02)">{logo_simple(WHITE, GOLD, m=False)}</g>'
+    y1, y2 = (206, 278) if WITH_MENTION else (228, 300)
+    s += f'<path d="{text_d("La propreté de vos espaces,", 500, 52, 1440, y1, anchor="end")}" fill="{WHITE}"/>'
+    s += f'<path d="{text_d("notre signature d’excellence.", 500, 52, 1440, y2, anchor="end")}" fill="#F0C24F"/>'
+    if WITH_MENTION:
+        s += f'<path d="{text_d(MENTION, 700, 24, 1440, 352, anchor="end", italic=False, tracking=.24)}" fill="{WHITE}" opacity=".85"/>'
     return s
 
 def post(with_slogan=True):
     s = f'<rect width="1080" height="1080" fill="{NAVY}"/>'
     if not with_slogan:
-        return s + f'<g transform="translate(17.5 281.6) scale(1.9)">{logo_simple(WHITE, GOLD)}</g>'
+        return s + f'<g transform="translate(17.5 {249 if WITH_MENTION else 281.6}) scale(1.9)">{logo_simple(WHITE, GOLD)}</g>'
     s += f'<g transform="translate(90 110) scale(1.5) translate(-132 12)">{pic_simple(WHITE, GOLD)}</g>'
     y = 560
     for line, col in (("La propreté", WHITE), ("de vos espaces,", WHITE), ("notre signature", "#F0C24F"), ("d’excellence.", "#F0C24F")):
         s += f'<path d="{text_d(line, 800, 92, 90, y)}" fill="{col}"/>'
         y += 112
-    s += f'<path d="{text_d("FIMAT SERVICE", 700, 30, 90, 1000, italic=False, tracking=.2)}" fill="{WHITE}"/>'
+    s += f'<path d="{text_d("FIMAT SERVICE", 700, 30, 90, 972 if WITH_MENTION else 1000, italic=False, tracking=.2)}" fill="{WHITE}"/>'
+    if WITH_MENTION:
+        s += f'<path d="{text_d(MENTION, 700, 22, 90, 1014, italic=False, tracking=.2)}" fill="#F0C24F"/>'
     return s
 
 ICONS = {
@@ -278,13 +293,14 @@ def svg(vb, body):
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}">\n{GRADS}\n{body}\n</svg>\n'
 
 # name, folder, viewBox, body, jpg background, pixel width, also_jpg
-VS, VN = (40, -46, 512, 362), (40, -30, 480, 340)   # viewBox with / without signature
+VS, VN = (40, -46, 512, 384 if WITH_MENTION else 362), (40, -30, 480, 364 if WITH_MENTION else 340)   # viewBox with / without signature
+HA, HN = (-10, 0, 640, 238 if WITH_MENTION else 214), (-10, 0, 640, 190 if WITH_MENTION else 170)  # horizontal
 A, B = "_avec-signature", "_sans-signature"
 ITEMS = [
  ("01_logo-complet" + A, "logo", VS, logo_full(True), WHITE, 2400),
  ("01_logo-complet" + B, "logo", VN, logo_full(False), WHITE, 2400),
- ("02_logo-horizontal" + A, "logo", (-10, 0, 640, 214), horizontal(True), WHITE, 2400),
- ("02_logo-horizontal" + B, "logo", (-10, 0, 640, 170), horizontal(False), WHITE, 2400),
+ ("02_logo-horizontal" + A, "logo", HA, horizontal(True), WHITE, 2400),
+ ("02_logo-horizontal" + B, "logo", HN, horizontal(False), WHITE, 2400),
  ("03_logo-simplifie-2-couleurs" + A, "logo", VS, logo_simple(NAVY, GOLD, True), WHITE, 2400),
  ("03_logo-simplifie-2-couleurs" + B, "logo", VN, logo_simple(NAVY, GOLD), WHITE, 2400),
  ("04_logo-fond-sombre-blanc-or" + A, "logo", VS, logo_simple(WHITE, GOLD, True), NAVY, 2400),
@@ -307,7 +323,7 @@ ITEMS = [
  ("publication-1080" + A, "reseaux-sociaux", (0, 0, 1080, 1080), post(True), NAVY, 1080),
  ("publication-1080" + B, "reseaux-sociaux", (0, 0, 1080, 1080), post(False), NAVY, 1080),
  ("signature-mail-logo-320", "email", VN, logo_full(False), WHITE, 320),
- ("signature-mail-horizontal-400", "email", (-10, 0, 640, 170), horizontal(False), WHITE, 400),
+ ("signature-mail-horizontal-400", "email", HN, horizontal(False), WHITE, 400),
 ]
 for k, v in ICONS.items():
     body = f'<g fill="none" stroke="{NAVY}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{v}</g>'

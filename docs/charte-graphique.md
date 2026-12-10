@@ -12,6 +12,12 @@ La charte complète, mise en page, est dans `design-source/logo-charte/project/C
 
 Idées portées par le dessin : les lieux entretenus (bureaux, immeubles, maisons), l'outil du métier montré sans détour, le geste de nettoyage qui enveloppe et protège, l'or pour l'excellence.
 
+## Mention des deux activités (décembre 2026)
+
+Le client a choisi la « voie 1 » parmi trois propositions (`design-source/logo-charte/project/Proposition7.dc.html`) : le dessin reste identique, une ligne **NETTOYAGE · IMPORT-EXPORT** s'ajoute sous le nom (Montserrat Bold droit, corps 15,5 dans le repère du logo, interlettrage 0,19 em, centrée en x = 280, ligne de base y = 322). Dans la bannière avec signature, la mention passe sous la phrase, à droite. Les pictogrammes, icônes d'application et miniatures n'ont pas de mention. En dessous d'environ 250 px de large, la mention devient difficile à lire : préférer alors le pictogramme.
+
+`build_export.py` produit la version avec mention ; `--sans-mention` redonne exactement la version d'origine (archivée dans `brand/archive/export-v1-sans-mention/`).
+
 ## Fichiers (`brand/export/`)
 
 Trois formats aux mêmes noms : `SVG/` (vectoriel, textes convertis en tracés), `PNG/` (fond transparent), `JPG/` (fond plein). Détail dans `brand/export/LISEZ-MOI.txt`.

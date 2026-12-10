@@ -20,6 +20,7 @@ Lire ce fichier en entier avant de toucher au code. Les détails sont dans `docs
 | Signature | **« La propreté de vos espaces, notre signature d'excellence. »** |
 | Logo | Proposition **I-3** : ville + maison, pulvérisateur bien visible posé dans la ville, jet doré en arc par-dessus les toits qui entoure le nom |
 | Texte du logo | « FIMAT » en Montserrat ExtraBold Italique, bleu marine ; « Service » en Bold Italique, or |
+| Activités | **Nettoyage et import-export** (décision du 10 décembre 2026, « voie 1 ») : le dessin du logo ne change pas, la mention **« NETTOYAGE · IMPORT-EXPORT »** (Montserrat Bold droit, espacé) s'ajoute sous le nom. Ancienne version sans mention : `brand/archive/` |
 | Signature dans le logo | Une seule ligne, le long du contour **en haut et à droite** ; chaque grand format existe **avec et sans** signature |
 | Couleurs et police | Voir tableau ci-dessous |
 | Prestations du site | Les cinq de la classe 37 (liste ci-dessous) |
@@ -64,7 +65,8 @@ docs/historique.md             déroulé des décisions et des retours du client
 docs/a-fournir.md              informations que le client doit encore donner
 site/index.html                PROTOTYPE autonome de la page d'accueil (s'ouvre directement dans un navigateur)
 site/assets/                   favicon et logos utiles au site
-brand/export/                  tous les fichiers du logo : SVG, PNG, JPG (voir LISEZ-MOI.txt)
+brand/export/                  tous les fichiers du logo, avec la mention Nettoyage · Import-Export : SVG, PNG, JPG (voir LISEZ-MOI.txt)
+brand/archive/                 version d'origine du logo, sans la mention
 design-source/logo-charte/     sources du canevas « Logo & charte » + build_export.py (génère brand/export)
 design-source/site-web/        sources du canevas « Site web » (project/) + scripts de construction (build/)
 apercu/                        captures du rendu validé en local (ordinateur et téléphone)
@@ -80,6 +82,8 @@ apercu/                        captures du rendu validé en local (ordinateur et
 - La ville illustrée du premier écran tient lieu de photos (aucune photo fournie).
 
 ## Prochaines étapes probables
+
+0. Import-export : le site et la charte (canevas) parlent encore uniquement de nettoyage. À voir avec Leclerc : place de l'import-export sur le site, et une signature qui couvre les deux métiers (l'actuelle ne parle que de propreté).
 
 1. Confirmer avec Leclerc l'hébergement et l'adresse voulue (c'est la raison de la bascule : « un lien plus parlant »).
 2. Choisir la base technique avec lui (site statique simple, ou générateur type Astro / Vite) et y refondre le prototype proprement : HTML sémantique, CSS et JS séparés, sans le moteur de gabarit.

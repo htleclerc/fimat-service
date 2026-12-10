@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+<defs>
+<linearGradient id="gG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3CF6B"/><stop offset=".5" stop-color="#D49A17"/><stop offset="1" stop-color="#F0C24F"/></linearGradient>
+<linearGradient id="gB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A7BE0"/><stop offset="1" stop-color="#163E96"/></linearGradient>
+<linearGradient id="gN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F4AA3"/><stop offset="1" stop-color="#0B1F4D"/></linearGradient>
+</defs>
+<rect width="100" height="100" rx="0" fill="url(#gN)"/>
+<path d="M58 29C48 12 26 14 12 46C28 22 48 20 58 35Z" fill="url(#gG)"/>
+<path d="M12 68L32 51L52 68" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M27 62h10v10h-10z" fill="url(#gG)"/>
+<path d="M66 84Q62 84 62 80V56Q62 50 68 48H80Q86 50 86 56V80Q86 84 82 84ZM69 40H79V48H69ZM66 40V34Q66 30 70 30H82Q86 30 86 34V40ZM58 29H66V35H58Z" fill="#FFFFFF"/>
+</svg>

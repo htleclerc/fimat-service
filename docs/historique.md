@@ -16,6 +16,9 @@ Résumé chronologique. Les citations sont les messages du client, fautes de fra
 10. Position de la signature : d'abord déplacée à droite sur deux lignes, **refusé** ; version retenue : « une seule couche, en haut à droite, pour le contour ».
 11. « Mets le slogan sur les grands formats, avec et sans » : chaque grand format existe dans les deux versions.
 
+12. (8 décembre 2026) « Je veux rajouter des activités d'import-export dedans, propose-moi 3 voies. » Voies proposées : 1 la mention, 2 le symbole enrichi (globe, conteneurs), 3 la marque à deux métiers (logo séparé FIMAT Import-Export).
+13. (10 décembre 2026) **Choix : voie 1.** Nouveau jeu de fichiers avec la mention.
+
 ## 2. Site web
 
 1. Demande : construire un site sur ce visuel, en s'inspirant de https://unicmultiservices.fr/ et des meilleurs du secteur ; d'abord le plan. Prestations : celles de la classe 37.

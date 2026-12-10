@@ -1,0 +1,44 @@
+ARCHIVE : version d'origine du logo, sans la mention « Nettoyage · Import-Export ».
+La version en cours est dans brand/export/.
+
+FIMAT Service — fichiers du logo (version 1, novembre 2026)
+Signature : « La propreté de vos espaces, notre signature d'excellence. »
+
+AVEC ET SANS SIGNATURE
+  Chaque grand format existe en deux fichiers : ..._avec-signature et ..._sans-signature.
+  Dans le logo, la signature suit le contour en haut et à droite, sur une seule ligne.
+  Dans la version horizontale, elle est écrite en ligne droite sous le logo.
+
+TROIS FORMATS, MÊMES NOMS DE FICHIERS
+  JPG/  images sur fond plein (blanc, ou Bleu Marine pour les versions blanches). Pour Word, e-mail, réseaux sociaux.
+  PNG/  images à fond transparent. Pour poser le logo sur une couleur ou une photo.
+  SVG/  fichiers vectoriels, agrandissables sans perte. Pour l'imprimeur, l'enseigne, le marquage du véhicule, la broderie.
+        Les textes y sont convertis en tracés : aucune police à installer.
+
+DOSSIERS
+  logo/             01 complet · 02 horizontal · 03 simplifié deux couleurs · 04 blanc et or pour fond sombre
+                    05 monochrome marine · 06 monochrome blanc      (chacun avec et sans signature, 2400 px de large)
+                    07 pictogramme · 08 pictogramme simplifié        (2000 px de large)
+  icones-app/       icône d'application 1024, 512, 192 et 64 px · miniatures 32 et 16 px
+  reseaux-sociaux/  photo de profil 1080 × 1080 · bannière 1500 × 500 et publication 1080 × 1080, avec et sans signature
+  email/            logo pour signature d'e-mail (320 px) et version horizontale (400 px), sans signature
+  pictogrammes/     12 pictogrammes au trait (512 px) : bureaux, copropriétés, particuliers, hôtels, commerces,
+                    résidences, nettoyage, qualité, téléphone, e-mail, adresse, site web
+
+QUEL FICHIER CHOISIR
+  Fond blanc ou clair ............ 01
+  Bandeau, en-tête étroit ........ 02
+  Très petit format, broderie .... 03
+  Fond sombre ou photo ........... 04
+  Une seule encre (tampon) ....... 05 ou 06
+  Sans signature dès que la phrase deviendrait trop petite pour être lue.
+
+COULEURS
+  Bleu Marine #12306B · Bleu Royal #1D4FB3 · Bleu Goutte #3B8FE0 · Azur clair #DCEEFB
+  Or #D9A21B (dégradé #F3CF6B → #D49A17 dans le logo complet) · Or profond #96690B
+
+POLICE
+  Montserrat (Google Fonts, licence libre OFL) : ExtraBold Italique pour FIMAT, Bold Italique pour Service
+  et pour la signature.
+
+Les JPG et PNG sont en RVB (écran). Pour l'impression, fournir les SVG à l'imprimeur, qui gérera la conversion CMJN.
