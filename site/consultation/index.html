@@ -26,6 +26,7 @@ header .wrap{display:flex;flex-direction:column;gap:14px}
 h1{margin:0;font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
 .intro{margin:0;max-width:44em;color:var(--mu);font-size:17px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.grid>.card:first-child{grid-column:1/-1}.grid>.card:first-child img{aspect-ratio:21/9}
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
 .body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
@@ -47,13 +48,14 @@ h2{margin:0;font-size:22px;font-weight:700;line-height:1.2}
 <header class="band">
 <div class="wrap">
 <div class="brand">FIMAT<span>Service</span></div>
-<h1>Quatre pistes pour la page d'accueil du site</h1>
+<h1>Les pistes pour la page d'accueil du site</h1>
 <p class="intro">Ouvrez chaque piste, sur ordinateur et sur téléphone, puis dites-nous laquelle vous préférez et pourquoi. Sur le premier écran de chacune, vous pouvez nettoyer la vitre ou la façade vous-même, à la souris ou au doigt.</p>
 </div>
 </header>
 
 <main class="band" style="padding-top:0">
 <div class="wrap grid">
+<article class="card"><img src="lille.jpg" alt="Aperçu de la version Lille : photo de la Grand'Place de Lille en plein écran, titre blanc, bouton doré"><div class="body"><span class="tag">Nouvelle version · direction retenue</span><h2>Lille, en photos réelles</h2><p>Conçue avec UX Pilot sur la base de la piste A : vraies photos de Lille, nouveau logo, prestations en grandes cartes photo, avant / après à glisser, devis en trois choix.</p><a class="go" href="../uxpilot-v3/">Ouvrir la version Lille<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
 <article class="card"><img src="v2.jpg" alt="Aperçu de la piste A : vitre embuée devant une ville au lever du soleil, panneau bleu nuit avec le titre"><div class="body"><span class="tag">Piste A · version de départ</span><h2>La vitre embuée</h2><p>Une vitre embuée devant la ville au lever du soleil : on l'essuie pour découvrir le site. Titres en gras, panneaux en verre dépoli bleu nuit, boutons dorés.</p><a class="go" href="../index.html">Ouvrir la piste A<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
 <article class="card"><img src="v3.jpg" alt="Aperçu de la piste B : tours de verre lavées par un pulvérisateur, écriture fine sur fond clair"><div class="body"><span class="tag">Piste B</span><h2>Le verre poli</h2><p>Écriture fine, surfaces en verre brillant et texturé. Un pulvérisateur puis une raclette lavent les tours ; avant / après à la raclette, sol qui reflète la ville.</p><a class="go" href="../v3.html">Ouvrir la piste B<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>
 <article class="card"><img src="nuit.jpg" alt="Aperçu de la piste C : ville de nuit plein écran, titre en lettres fines, filets dorés"><div class="body"><span class="tag">Piste C</span><h2>La nuit</h2><p>La ville de nuit en plein écran, lune et fenêtres éclairées, comme un palace. Titres à empattements, angles vifs et filets dorés.</p><a class="go" href="../v3-nuit.html">Ouvrir la piste C<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article>

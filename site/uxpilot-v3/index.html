@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>FIMAT Service — Nettoyage professionnel à Lille</title>
+<meta name="description" content="FIMAT Service : nettoyage de bureaux, copropriétés, vitres, maisons et appartements, fins de chantier à Lille et alentours. Devis gratuit.">
+<meta name="theme-color" content="#12306B">
+<link rel="icon" href="../assets/logo-fimat-2026.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+<style>
+/* Implémentation de la V3 générée dans UX Pilot (page « Design complet du site web »),
+   avec le logo 2026 de la planche de marque UX Pilot et de vraies photos de Lille (Wikimedia Commons). */
+:root{color-scheme:light;--ma:#12306B;--de:#0B1F4D;--ro:#1D4FB3;--go:#3B8FE0;--az:#DCEEFB;--gr:#F3F5FA;--or:#D9A21B;--orl:#F0C24F;--ord:#96690B;--tx:#4A5A78;--sl:#7D8DB0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ma);font:400 17px/1.6 Manrope,'Helvetica Neue',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--orl);outline-offset:3px}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1272px;margin:0 auto}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(32px,3.6vw,48px)}
+.eyebrow{display:block;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ord);margin-bottom:14px}
+.dark .eyebrow,.hero .eyebrow{color:var(--orl)}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* logo */
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:52px;height:auto}
+.logo span{font:italic 800 24px/1 Montserrat,sans-serif;color:#fff;letter-spacing:-.01em}
+.logo span b{font-weight:700;color:var(--or);margin-left:6px}
+
+/* boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 32px;border-radius:999px;border:0;font:700 16.5px Manrope,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s,transform .25s,box-shadow .25s}
+.btn .ic{transition:transform .25s}.btn:hover .ic{transform:translateX(4px)}
+.btn-or{background:var(--or);color:var(--de)}
+.btn-or:hover{background:var(--orl);transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(150,105,11,.8)}
+.btn-ln{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75)}
+.btn-ln:hover{background:#fff;color:var(--ma)}
+.btn-ma{background:var(--ma);color:#fff;min-height:46px;padding:0 24px;font-size:15px}
+.btn-ma:hover{background:var(--ro)}
+
+/* en-tête */
+.hd{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .35s,box-shadow .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.hd.solid{background:rgba(18,48,107,.97);box-shadow:0 8px 30px -18px rgba(0,0,0,.6)}
+.hd.hide{transform:translateY(-100%)}
+.hd .in{max-width:1272px;margin:0 auto;min-height:96px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:env(safe-area-inset-top,0px);transition:min-height .35s}
+.hd.solid .in{min-height:76px}
+.nav{display:flex;gap:36px}
+.nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15.5px;position:relative;padding:10px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--orl);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.hr{display:flex;align-items:center;gap:22px}
+.tel{display:flex;align-items:center;gap:8px;color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap}
+.tel .ic{color:var(--orl);width:18px;height:18px}
+.hd .btn{min-height:48px;padding:0 26px;font-size:15.5px}
+
+/* premier écran */
+.hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:flex-end;overflow:hidden;background:var(--de);color:#fff}
+.hero picture,.hero .ph{position:absolute;inset:0}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:55% 60%;transform-origin:60% 50%;animation:kb 22s ease-out both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,48,107,.86) 0%,rgba(18,48,107,.62) 48%,rgba(18,48,107,.38) 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;z-index:1;background:linear-gradient(180deg,rgba(11,31,77,0),rgba(11,31,77,.55))}
+.hin{position:relative;z-index:2;width:100%;padding-top:160px;padding-bottom:clamp(72px,10vh,120px)}
+.hin h1{font-size:clamp(40px,5.2vw,74px);font-weight:800;max-width:15em;line-height:1.06}
+.hin h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hin h1 .ln>span{display:inline-block;animation:up 1s cubic-bezier(.2,.75,.1,1) both}
+@keyframes up{from{transform:translateY(105%)}}
+.hin p{margin:26px 0 0;max-width:36em;font-size:clamp(17px,1.5vw,21px);color:#E3EAF7;animation:fd .9s .7s both}
+.hb{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px;animation:fd .9s .85s both}
+.hero .eyebrow{animation:fd .8s .1s both}
+@keyframes fd{from{opacity:0;transform:translateY(16px)}}
+.scroll{position:absolute;right:max(5vw,16px);bottom:36px;z-index:2;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9D6EE}
+.scroll i{width:1px;height:46px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
+.scroll i::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--orl);animation:sc 2s ease-in-out infinite}
+@keyframes sc{to{top:100%}}
+
+/* bandeau clients */
+.cl{background:var(--ma);color:#fff}
+.cl .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;min-height:84px;padding-block:18px}
+.cl .eyebrow{margin:0}
+.cl ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:14px 36px}
+.cl li{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15.5px}
+.cl li .ic{color:var(--orl);width:20px;height:20px}
+
+/* manifeste */
+.mf{padding-block:clamp(96px,11vw,160px);text-align:center}
+.mf i{display:block;width:48px;height:4px;background:var(--or);margin:0 auto 34px;transform-origin:center}
+.mf p{margin:0 auto;max-width:21em;font-size:clamp(32px,4vw,58px);font-weight:800;line-height:1.12;letter-spacing:-.03em}
+.mf p span{display:block;color:var(--sl)}
+
+/* prestations */
+.pr{padding-block:0 clamp(96px,10vw,140px)}
+.pr h2{margin-bottom:56px}
+.svc{display:flex;flex-direction:column;gap:28px}
+.card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--gr);border-radius:24px;overflow:hidden;min-height:440px}
+.card:nth-child(even) .cp{order:2}
+.cp{position:relative;overflow:hidden;background:var(--az)}
+.cp img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover .cp img{transform:scale(1.05)}
+.cp small{position:absolute;right:10px;bottom:8px;font-size:11px;color:rgba(255,255,255,.85);text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.ct{padding:clamp(32px,4vw,60px);display:flex;flex-direction:column;justify-content:center;gap:16px}
+.ct .n{font-weight:800;color:var(--ord);font-size:18px}
+.ct h3{font-size:clamp(26px,2.3vw,32px)}
+.ct p{margin:0;color:var(--tx);max-width:28em}
+.ct ul{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-direction:column;gap:8px;font-weight:600;font-size:15.5px}
+.ct li{display:flex;align-items:center;gap:12px}
+.ct li .ic{color:var(--or);width:18px;height:18px;stroke-width:2.2}
+.ct .btn{align-self:flex-start}
+
+/* avant après */
+.ba{background:var(--ma);color:#fff;padding-block:clamp(96px,10vw,140px)}
+.ba .wrap{max-width:1060px}
+.ba p.lead{margin:16px 0 44px;color:#C9D6EE;font-size:18px}
+.cmp{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;--p:50%;background:#0B1F4D;user-select:none}
+.cmp>div{position:absolute;inset:0}
+.cmp img{width:100%;height:100%;object-fit:cover}
+.cmp canvas{position:absolute;inset:0;width:100%;height:100%}
+.bf{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.bf img{filter:grayscale(1) brightness(.82) contrast(.92)}
+.af::after{content:"";position:absolute;top:-20%;bottom:-20%;width:18%;left:-30%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.35),rgba(255,255,255,0));transform:skewX(-14deg);animation:gl 5s 1s ease-in-out infinite}
+@keyframes gl{0%{left:-30%}40%,100%{left:120%}}
+.kn{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;pointer-events:none}
+.kn span{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:var(--or);color:var(--de);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.tg{position:absolute;top:20px;padding:8px 16px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.12em;pointer-events:none}
+.tg.a{left:20px;background:var(--ma);color:#fff}
+.tg.b{right:20px;background:var(--or);color:var(--de)}
+#rng{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;-webkit-appearance:none;appearance:none}
+.cmp:has(#rng:focus-visible){outline:3px solid var(--orl);outline-offset:4px}
+.cr{margin:12px 0 0;font-size:12.5px;color:#93A6CF}
+
+/* méthode */
+.me{padding-block:clamp(96px,10vw,140px)}
+.me h2{margin-bottom:56px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.step{border-top:2px solid var(--ma);padding-top:28px;position:relative}
+.step::before{content:"";position:absolute;top:-2px;left:0;height:2px;width:100%;background:var(--or);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.step.in::before{transform:scaleX(1)}
+.step .ic{color:var(--or);width:28px;height:28px}
+.step h3{font-size:24px;margin:22px 0 12px}
+.step p{margin:0;color:var(--tx);font-size:16px}
+
+/* engagements */
+.en{background:var(--gr);padding-block:clamp(96px,10vw,140px)}
+.en h2{margin-bottom:48px}
+.eg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.box{background:#fff;border-radius:24px;padding:36px 40px}
+.qc h3{font-size:24px;margin-bottom:24px}
+.qc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px;font-weight:600}
+.qc li{display:flex;align-items:center;gap:12px}
+.qc li .ic{color:var(--or);width:18px;height:18px;stroke-width:2.2}
+.qc small{display:block;margin-top:24px;color:var(--sl);font-size:13.5px}
+.stack{display:flex;flex-direction:column;gap:24px}
+.stack .box{display:flex;gap:20px;align-items:flex-start;padding:30px 36px}
+.stack .ic{color:var(--or);width:28px;height:28px}
+.stack h3{font-size:22px;margin-bottom:4px}
+.stack p{margin:0;color:var(--tx)}
+.fig{margin-top:24px;background:var(--ma);border-radius:24px;color:#fff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:44px 40px;text-align:center}
+.fig strong{display:block;font-size:clamp(24px,2.4vw,34px);font-weight:700;color:var(--orl);line-height:1.15}
+.fig span{display:block;margin-top:8px;color:#C9D6EE;font-size:15px}
+
+/* zone */
+.zo{padding-block:clamp(96px,10vw,140px)}
+.zo .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:center}
+.zo p{margin:22px 0 34px;color:var(--tx);font-size:18px}
+.zo figure{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:var(--az)}
+.zo figure img{width:100%;height:100%;object-fit:cover}
+.zo figure small{position:absolute;right:10px;bottom:8px;font-size:11px;color:rgba(255,255,255,.9);text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.pin{position:absolute;left:22px;bottom:22px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.95);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;color:var(--ma)}
+.pin .ic{color:var(--or);width:18px;height:18px}
+
+/* questions */
+.fa{background:var(--gr);padding-block:clamp(96px,10vw,140px)}
+.fa .wrap{max-width:860px}
+.fa h2{text-align:center;margin-bottom:48px}
+.fq{background:#fff;border-radius:18px;margin-bottom:14px;transition:box-shadow .3s}
+.fq[open]{box-shadow:0 18px 40px -28px rgba(18,48,107,.5)}
+.fq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;padding:0 28px;font-weight:700;font-size:17.5px;cursor:pointer;list-style:none}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary .ic{color:var(--or);transition:transform .3s}
+.fq[open] summary .ic{transform:rotate(45deg)}
+.fq p{margin:-6px 28px 0;padding-bottom:24px;color:var(--tx)}
+
+/* devis */
+.dv{background:var(--ma);color:#fff;padding-block:clamp(96px,10vw,140px)}
+.dv .wrap{max-width:952px}
+.dv h2{text-align:center}
+.dv .lead{text-align:center;margin:16px 0 48px;color:#C9D6EE;font-size:18px}
+.form{background:#fff;color:var(--ma);border-radius:24px;padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;gap:30px}
+fieldset{margin:0;padding:0;border:0;min-width:0}
+legend{padding:0;margin-bottom:14px;font-weight:700;font-size:15.5px}
+.chs{display:flex;flex-wrap:wrap;gap:12px}
+.ch{min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid #D5DDEB;background:#fff;color:var(--ma);font:600 15.5px Manrope,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.ch:hover{border-color:var(--ma);transform:translateY(-1px)}
+.ch[aria-pressed="true"]{background:var(--ma);border-color:var(--ma);color:#fff}
+.fl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fl label{display:flex;flex-direction:column;gap:8px;font-weight:700;font-size:15px}
+.fl input{min-height:54px;padding:0 18px;border:1.5px solid #D5DDEB;border-radius:14px;font:500 16px Manrope,sans-serif;color:var(--ma);background:#fff}
+.fl input:focus{outline:none;border-color:var(--ma);box-shadow:0 0 0 3px rgba(240,194,79,.5)}
+.fr{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.sum{margin:0;color:var(--tx);font-size:15px}
+.sum strong{color:var(--ma)}
+.msg{margin:0;padding:14px 18px;border-radius:14px;background:#FBF3DC;color:#5B4510;font-size:15px}
+
+/* pied */
+.ft{background:var(--de);color:#C9D6EE;padding-block:72px 40px}
+.ftg{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
+.ft .logo img{width:46px}
+.ft p.sig{margin:20px 0 0;max-width:22em;color:#E3EAF7}
+.ft h4{margin:0 0 16px;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--orl)}
+.ft ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ft a{text-decoration:none}.ft a:hover{color:#fff}
+.ftb{margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px}
+.ftb p{margin:0 0 10px}
+.ftb .cred{font-size:12.5px;color:#93A6CF;max-width:110em}
+
+.mbar{display:none}
+
+/* apparitions */
+.rv{transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv:not(.in){opacity:0;transform:translateY(36px)}
+.js .mf i:not(.in){transform:scaleX(0)}
+.mf i{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+
+@media (max-width:1100px){.nav{display:none}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}}
+@media (max-width:860px){
+.card,.zo .wrap,.eg{grid-template-columns:minmax(0,1fr)}
+.card:nth-child(even) .cp{order:0}
+.cp{aspect-ratio:16/10}
+.card{min-height:0}
+.fig{grid-template-columns:minmax(0,1fr);padding:32px 24px}
+.ftg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ftg>div:first-child{grid-column:1/-1}
+.cl .wrap{justify-content:flex-start}
+}
+@media (max-width:640px){
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+.tel{display:none}
+.hd .btn{display:none}
+.hd .in{min-height:76px}
+.logo img{width:44px}.logo span{font-size:21px}
+.hero{min-height:calc(100svh - 76px)}
+.hero::before{background:linear-gradient(180deg,rgba(18,48,107,.55) 0%,rgba(18,48,107,.78) 55%,rgba(11,31,77,.92) 100%)}
+.hin{padding-top:130px;padding-bottom:56px}
+.hb .btn{width:100%}
+.scroll{display:none}
+.steps{grid-template-columns:minmax(0,1fr)}
+.box,.stack .box{padding:28px 24px}
+.fl{grid-template-columns:minmax(0,1fr)}
+.fr .btn{width:100%}
+.fq summary{padding:0 20px;font-size:16.5px}.fq p{margin:-6px 20px 0}
+.cmp{aspect-ratio:4/5}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(11,31,77,.97)}
+.mbar a{flex:1;min-height:52px;display:flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700;font-size:15.5px;text-decoration:none;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.mbar a.m{flex:1.5;background:var(--or);color:var(--de);box-shadow:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+<div class="in band">
+<a class="logo" href="#haut" aria-label="FIMAT Service, retour en haut"><img src="../assets/logo-fimat-2026.svg" alt="" width="52" height="42"><span>FIMAT<b>Service</b></span></a>
+<nav class="nav" aria-label="Navigation principale"><a href="#prestations">Prestations</a><a href="#methode">Méthode</a><a href="#engagements">Engagements</a><a href="#questions">Questions</a></nav>
+<div class="hr"><span class="tel"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg>[Téléphone]</span><a class="btn btn-or" href="#devis">Devis gratuit</a></div>
+</div>
+</header>
+
+<main>
+<section class="hero" id="haut">
+<div class="ph"><img src="photos/grand-place.jpg" alt="La Grand'Place de Lille et le beffroi de la Chambre de commerce, pavés mouillés après la pluie" fetchpriority="high"></div>
+<div class="hin band">
+<div class="wrap">
+<span class="eyebrow">Nettoyage professionnel à Lille et alentours</span>
+<h1><span class="ln"><span style="animation-delay:.15s">La propreté de vos</span></span><span class="ln"><span style="animation-delay:.28s">espaces, notre signature</span></span><span class="ln"><span style="animation-delay:.41s">d'excellence.</span></span></h1>
+<p>Bureaux, copropriétés, commerces, maisons et appartements : un entretien minutieux, contrôlé après chaque passage.</p>
+<div class="hb"><a class="btn btn-or" href="#devis">Demander un devis gratuit<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ln" href="#prestations">Nos prestations</a></div>
+</div>
+</div>
+<div class="scroll" aria-hidden="true"><i></i>Défiler</div>
+</section>
+
+<section class="cl band" aria-label="Nos clients">
+<div class="wrap">
+<span class="eyebrow">Ils nous confient leurs espaces</span>
+<ul>
+<li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 21V5h9v16M14 10h5v11M3 21h18M8 9h3M8 13h3M8 17h3"/></svg>Bureaux et entreprises</li>
+<li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 21V9h7v12M13 21V4h7v17M3 21h18M7 12.5h1M7 16.5h1M16 8h1M16 12h1M16 16h1"/></svg>Syndics et copropriétés</li>
+<li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M3.5 11.5L12 4l8.5 7.5M6 10v10h12V10M10 20v-5h4v5"/></svg>Particuliers</li>
+<li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M4 9l2-5h12l2 5M4 9h16v11H4zM9 20v-5h6v5M4 9c0 1.5 1.3 2.5 2.7 2.5S9.3 10.5 9.3 9c0 1.5 1.3 2.5 2.7 2.5s2.7-1 2.7-2.5c0 1.5 1.3 2.5 2.7 2.5S20 10.5 20 9"/></svg>Hôtels et commerces</li>
+<li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M6 3h12l3 6-9 12L3 9zM3 9h18M9 3l3 18M15 3l-3 18"/></svg>Résidences haut de gamme</li>
+</ul>
+</div>
+</section>
+
+<section class="mf band" aria-label="Notre conviction">
+<i aria-hidden="true" id="mfbar"></i>
+<p class="rv">Un lieu propre ne se remarque pas. <span>Un lieu impeccable, si.</span></p>
+</section>
+
+<section class="pr band" id="prestations">
+<div class="wrap">
+<div class="rv"><span class="eyebrow">Prestations</span><h2>Cinq savoir-faire,<br>une même exigence.</h2></div>
+<div class="svc">
+<article class="card rv"><div class="cp"><img src="photos/tour-de-lille.jpg" alt="La Tour de Lille et la tour Lilleurope, quartier d'affaires d'Euralille" loading="lazy"><small>kallerna, CC BY-SA 4.0</small></div><div class="ct"><span class="n">01</span><h3>Bureaux et locaux professionnels</h3><p>Des espaces de travail irréprochables, entretenus en dehors de vos heures d'activité.</p><ul><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Passages réguliers planifiés</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sanitaires et parties communes</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Contrôle après chaque passage</li></ul><a class="btn btn-ma" href="#devis" data-what="1">Demander un devis</a></div></article>
+<article class="card rv"><div class="cp"><img src="photos/tenremonde.jpg" alt="Façade d'immeuble, rue de Tenremonde à Lille" loading="lazy"><small>Velvet, CC BY-SA 4.0</small></div><div class="ct"><span class="n">02</span><h3>Bâtiments et copropriétés</h3><p>Halls, escaliers et parkings soignés pour valoriser votre résidence.</p><ul><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Halls, escaliers, ascenseurs</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Locaux poubelles et parkings</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Suivi pour le syndic</li></ul><a class="btn btn-ma" href="#devis" data-what="2">Demander un devis</a></div></article>
+<article class="card rv"><div class="cp"><img src="photos/lille-europe.jpg" alt="La grande façade vitrée de la gare Lille-Europe" loading="lazy"><small>Remi Jouan, CC BY-SA 3.0</small></div><div class="ct"><span class="n">03</span><h3>Vitres et surfaces</h3><p>Une transparence parfaite, sans traces, de la baie vitrée à la façade.</p><ul><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Vitrerie intérieure et extérieure</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Façades et verrières</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Surfaces techniques</li></ul><a class="btn btn-ma" href="#devis" data-what="3">Demander un devis</a></div></article>
+<article class="card rv"><div class="cp"><img src="photos/vieux-faubourg.jpg" alt="Maisons de ville, rue du Vieux Faubourg à Lille" loading="lazy"><small>Chabe01, CC BY-SA 4.0</small></div><div class="ct"><span class="n">04</span><h3>Maisons et appartements</h3><p>Un entretien de confiance, adapté à votre rythme et à votre intérieur.</p><ul><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ménage régulier ou ponctuel</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Grand nettoyage de printemps</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Intervenants attitrés</li></ul><a class="btn btn-ma" href="#devis" data-what="4">Demander un devis</a></div></article>
+<article class="card rv"><div class="cp"><img src="photos/euralille.jpg" alt="Vue générale du quartier d'Euralille" loading="lazy"><small>Jännick Jérémy, domaine public</small></div><div class="ct"><span class="n">05</span><h3>Après travaux et fin de chantier</h3><p>Poussières, résidus et traces disparaissent pour une remise des clés impeccable.</p><ul><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Décapage des résidus</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nettoyage fin de toutes surfaces</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Livraison prête à occuper</li></ul><a class="btn btn-ma" href="#devis" data-what="5">Demander un devis</a></div></article>
+</div>
+</div>
+</section>
+
+<section class="ba band dark" aria-labelledby="ba-t">
+<div class="wrap">
+<div class="rv"><span class="eyebrow">Avant / après</span><h2 id="ba-t">La différence se voit.</h2><p class="lead">Faites glisser pour comparer une façade vitrée avant et après intervention.</p></div>
+<div class="cmp rv" id="cmp">
+<div class="af"><img src="photos/tour-lille.jpg" alt="Façade vitrée de la tour Lille après nettoyage" loading="lazy"></div>
+<div class="bf"><img src="photos/tour-lille.jpg" alt="" loading="lazy"><canvas id="dirt" aria-hidden="true"></canvas></div>
+<span class="tg a">AVANT</span><span class="tg b">APRÈS</span>
+<div class="kn" aria-hidden="true"><span><svg viewBox="0 0 24 24" class="ic" style="width:22px;height:22px;stroke-width:2.4"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></span></div>
+<input id="rng" type="range" min="0" max="100" value="50" aria-label="Comparer la façade avant et après nettoyage">
+</div>
+<p class="cr">Photo : Chabe01, CC BY-SA 4.0. L'état « avant » est une simulation.</p>
+</div>
+</section>
+
+<section class="me band" id="methode">
+<div class="wrap">
+<div class="rv"><span class="eyebrow">Méthode</span><h2>Quatre étapes, aucun détail laissé au hasard.</h2></div>
+<div class="steps">
+<div class="step rv"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><h3>1. La visite</h3><p>Nous découvrons vos espaces et vos attentes sur place.</p></div>
+<div class="step rv" style="--d:.1s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg><h3>2. Le devis</h3><p>Une proposition claire, gratuite et sans engagement.</p></div>
+<div class="step rv" style="--d:.2s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><h3>3. L'intervention</h3><p>Une équipe formée, des produits adaptés, un protocole précis.</p></div>
+<div class="step rv" style="--d:.3s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/></svg><h3>4. Le contrôle</h3><p>Vérification point par point après chaque passage.</p></div>
+</div>
+</div>
+</section>
+
+<section class="en band" id="engagements">
+<div class="wrap">
+<div class="rv"><span class="eyebrow">Engagements</span><h2>Ce que nous vous promettons.</h2></div>
+<div class="eg">
+<div class="box qc rv"><h3>Contrôle qualité</h3><ul><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sols et surfaces sans traces</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sanitaires désinfectés</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Poubelles vidées, consommables vérifiés</li><li><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Compte rendu de passage</li></ul><small>Exemple de points de contrôle, à adapter à vos lieux.</small></div>
+<div class="stack">
+<div class="box rv" style="--d:.08s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><h3>Devis gratuit</h3><p>Réponse sous [délai].</p></div></div>
+<div class="box rv" style="--d:.16s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div><h3>Entreprise assurée</h3><p>[À confirmer]</p></div></div>
+<div class="box rv" style="--d:.24s"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M7 11v9H4v-9zM7 11l4-8a2.5 2.5 0 0 1 3 3l-1 4h6a2 2 0 0 1 2 2.3l-1.2 6A2 2 0 0 1 17.8 20H7"/></svg><div><h3>Garantie</h3><p>[À définir]</p></div></div>
+</div>
+</div>
+<div class="fig rv"><div><strong>[Année de création]</strong><span>Création</span></div><div><strong>[Clients accompagnés]</strong><span>Clients accompagnés</span></div><div><strong>[Avis Google]</strong><span>Avis Google</span></div></div>
+</div>
+</section>
+
+<section class="zo band" aria-labelledby="zo-t">
+<div class="wrap">
+<div class="rv"><span class="eyebrow">Zone d'intervention</span><h2 id="zo-t">Au cœur de Lille, et autour.</h2><p>Nous intervenons à Lille et dans [communes à préciser].</p><a class="btn btn-ma" href="#devis">Vérifier ma commune</a></div>
+<figure class="rv" style="--d:.1s"><img src="photos/vieux-marche.jpg" alt="Place du Vieux Marché aux Chevaux, dans le centre de Lille" loading="lazy"><span class="pin"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Lille et alentours</span><small>Pierre André Leclercq, CC BY-SA 4.0</small></figure>
+</div>
+</section>
+
+<section class="fa band" id="questions">
+<div class="wrap">
+<h2 class="rv">Questions fréquentes</h2>
+<details class="fq" open><summary>Le devis est-il vraiment gratuit ?<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Oui, il est gratuit et sans engagement.</p></details>
+<details class="fq"><summary>Intervenez-vous en dehors des horaires de bureau ?<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>[Réponse à préciser]</p></details>
+<details class="fq"><summary>Fournissez-vous le matériel et les produits ?<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>[Réponse à préciser]</p></details>
+<details class="fq"><summary>Comment est contrôlée la qualité ?<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Chaque passage est vérifié point par point. Un écart ? Nous revenons le corriger.</p></details>
+<details class="fq"><summary>Dans quelles communes intervenez-vous ?<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Lille et [communes à préciser].</p></details>
+</div>
+</section>
+
+<section class="dv band dark" id="devis">
+<div class="wrap">
+<h2 class="rv">Parlons de vos espaces.</h2>
+<p class="lead rv">Trois choix, deux coordonnées, et nous revenons vers vous.</p>
+<form class="form rv" id="form" novalidate>
+<fieldset><legend>Vous êtes</legend><div class="chs">
+<button type="button" class="ch" data-k="who" data-v="Entreprise" aria-pressed="false">Entreprise</button><button type="button" class="ch" data-k="who" data-v="Syndic / copropriété" aria-pressed="false">Syndic / copropriété</button><button type="button" class="ch" data-k="who" data-v="Particulier" aria-pressed="false">Particulier</button><button type="button" class="ch" data-k="who" data-v="Commerce ou hôtel" aria-pressed="false">Commerce ou hôtel</button>
+</div></fieldset>
+<fieldset><legend>Votre besoin</legend><div class="chs">
+<button type="button" class="ch" data-k="what" data-v="Bureaux" data-i="1" aria-pressed="false">Bureaux</button><button type="button" class="ch" data-k="what" data-v="Parties communes" data-i="2" aria-pressed="false">Parties communes</button><button type="button" class="ch" data-k="what" data-v="Vitres" data-i="3" aria-pressed="false">Vitres</button><button type="button" class="ch" data-k="what" data-v="Domicile" data-i="4" aria-pressed="false">Domicile</button><button type="button" class="ch" data-k="what" data-v="Après travaux" data-i="5" aria-pressed="false">Après travaux</button>
+</div></fieldset>
+<fieldset><legend>La fréquence</legend><div class="chs">
+<button type="button" class="ch" data-k="freq" data-v="Ponctuelle" aria-pressed="false">Ponctuelle</button><button type="button" class="ch" data-k="freq" data-v="Hebdomadaire" aria-pressed="false">Hebdomadaire</button><button type="button" class="ch" data-k="freq" data-v="Quotidienne" aria-pressed="false">Quotidienne</button>
+</div></fieldset>
+<div class="fl"><label for="n">Votre nom<input id="n" type="text" autocomplete="name"></label><label for="t">Votre téléphone<input id="t" type="tel" autocomplete="tel"></label></div>
+<div class="fr"><button type="submit" class="btn btn-or">Envoyer ma demande<svg viewBox="0 0 24 24" class="ic" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><p class="sum" aria-live="polite"><strong>Votre demande :</strong> <span id="sum">à compléter</span></p></div>
+<p class="msg" id="msg" hidden>Démonstration : le formulaire n'est pas encore branché, rien n'a été envoyé.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer class="ft band">
+<div class="wrap">
+<div class="ftg">
+<div><a class="logo" href="#haut"><img src="../assets/logo-fimat-2026.svg" alt="" width="46" height="37"><span>FIMAT<b>Service</b></span></a><p class="sig">La propreté de vos espaces, notre signature d'excellence.</p></div>
+<div><h4>Liens</h4><ul><li><a href="#prestations">Prestations</a></li><li><a href="#methode">Méthode</a></li><li><a href="#engagements">Engagements</a></li><li><a href="#questions">Questions</a></li></ul></div>
+<div><h4>Contact</h4><ul><li>[Téléphone]</li><li>[E-mail]</li><li>[Adresse]</li><li>[Horaires]</li></ul></div>
+</div>
+<div class="ftb"><p>© 2026 FIMAT Service · SIRET [numéro] · <a href="#haut">Mentions légales</a> · <a href="#haut">Confidentialité</a></p>
+<p class="cred">Crédits photos (Wikimedia Commons) : Velvet, CC BY-SA 4.0 (Grand'Place, rue de Tenremonde) ; kallerna, CC BY-SA 4.0 (Tour de Lille) ; Remi Jouan, CC BY-SA 3.0 (Lille-Europe) ; Chabe01, CC BY-SA 4.0 (rue du Vieux Faubourg, tour Lille) ; Jännick Jérémy, domaine public (Euralille) ; Pierre André Leclercq, CC BY-SA 4.0 (place du Vieux Marché aux Chevaux). Photos recadrées et compressées.</p></div>
+</div>
+</footer>
+
+<nav class="mbar" aria-label="Contact rapide"><a href="#devis">Appeler</a><a class="m" href="#devis">Devis gratuit</a></nav>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* en-tête */
+const hd=$('#hd');let ly=0;
+const onS=()=>{const y=scrollY;hd.classList.toggle('solid',y>60);if(y<300||y<ly-4)hd.classList.remove('hide');else if(y>ly+4)hd.classList.add('hide');ly=y;};
+addEventListener('scroll',onS,{passive:true});onS();
+
+/* apparitions */
+if('IntersectionObserver' in window&&!still){
+  document.documentElement.classList.add('js');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+  $$('.rv,.step,#mfbar').forEach(el=>io.observe(el));
+}else $$('.step').forEach(s=>s.classList.add('in'));
+
+/* avant / après : voile de saleté dessiné sur la moitié « avant » */
+const cmp=$('#cmp'),rng=$('#rng'),cv=$('#dirt');
+function dirt(){const r=cmp.getBoundingClientRect();if(!r.width)return;const d=Math.min(devicePixelRatio||1,2);cv.width=r.width*d;cv.height=r.height*d;const c=cv.getContext('2d');c.setTransform(d,0,0,d,0,0);
+  let s=7;const q=()=>(s=s*16807%2147483647)/2147483647;const W=r.width,H=r.height;
+  let g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'rgba(120,110,90,.22)');g.addColorStop(1,'rgba(96,84,62,.4)');c.fillStyle=g;c.fillRect(0,0,W,H);
+  for(let i=0;i<W*H/1400;i++){const x=q()*W,y=q()*H,z=6+q()*26;g=c.createRadialGradient(x,y,0,x,y,z);g.addColorStop(0,'rgba(80,66,44,'+(.08+q()*.16).toFixed(2)+')');g.addColorStop(1,'rgba(80,66,44,0)');c.fillStyle=g;c.fillRect(x-z,y-z,2*z,2*z);}
+  for(let i=0;i<W/9;i++){const x=q()*W,y=q()*H*.7,l=30+q()*140;g=c.createLinearGradient(0,y,0,y+l);g.addColorStop(0,'rgba(70,58,40,.3)');g.addColorStop(1,'rgba(70,58,40,0)');c.fillStyle=g;c.fillRect(x,y,1+q()*2,l);}}
+let cw=0;new ResizeObserver(()=>{if(cmp.clientWidth!==cw){cw=cmp.clientWidth;dirt();}}).observe(cmp);
+const setP=v=>{cmp.style.setProperty('--p',v+'%');rng.value=v;};
+let anim=false;rng.addEventListener('input',()=>{anim=false;setP(+rng.value);});
+if(!still&&'IntersectionObserver' in window){const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();const t0=performance.now(),K=[[0,50],[.3,18],[.7,82],[1,50]];anim=true;
+  const f=n=>{if(!anim)return;const t=Math.min(1,(n-t0)/2600);let v=50;for(let i=1;i<K.length;i++)if(t<=K[i][0]){const a=K[i-1],b=K[i],u=(t-a[0])/(b[0]-a[0]),e=u<.5?2*u*u:1-((-2*u+2)**2)/2;v=a[1]+(b[1]-a[1])*e;break;}setP(Math.round(v));if(t<1)requestAnimationFrame(f);};
+  setTimeout(()=>requestAnimationFrame(f),400);},{threshold:.5});o.observe(cmp);}
+
+/* devis */
+const st={who:'',what:'',freq:''};
+const render=()=>{$$('.ch').forEach(b=>b.setAttribute('aria-pressed',String(st[b.dataset.k]===b.dataset.v)));const p=[st.who,st.what,st.freq].filter(Boolean);$('#sum').textContent=p.length?p.join(' · '):'à compléter';};
+$$('.ch').forEach(b=>b.addEventListener('click',()=>{st[b.dataset.k]=st[b.dataset.k]===b.dataset.v?'':b.dataset.v;render();}));
+$$('[data-what]').forEach(a=>a.addEventListener('click',()=>{const b=$('.ch[data-i="'+a.dataset.what+'"]');if(b){st.what=b.dataset.v;render();}}));
+$('#form').addEventListener('submit',e=>{e.preventDefault();$('#msg').hidden=false;});
+}
+</script>
+</body>
+</html>
