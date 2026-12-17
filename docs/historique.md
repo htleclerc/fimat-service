@@ -18,6 +18,7 @@ Résumé chronologique. Les citations sont les messages du client, fautes de fra
 
 12. (8 décembre 2026) « Je veux rajouter des activités d'import-export dedans, propose-moi 3 voies. » Voies proposées : 1 la mention, 2 le symbole enrichi (globe, conteneurs), 3 la marque à deux métiers (logo séparé FIMAT Import-Export).
 13. (10 décembre 2026) **Choix : voie 1.** Nouveau jeu de fichiers avec la mention.
+14. (17 décembre 2026) « Refais-moi le logo sans l'écriture import-export » : **retour au logo sans mention**, la version avec mention est archivée.
 
 ## 2. Site web
 

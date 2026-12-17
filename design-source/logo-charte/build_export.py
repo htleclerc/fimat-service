@@ -11,8 +11,9 @@ from PIL import Image
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 OUT = _ARGS[0] if _ARGS else os.path.join(_HERE, "..", "..", "brand", "export")
-# Voie 1 (décembre 2026) : la mention « NETTOYAGE · IMPORT-EXPORT » sous le logo. --sans-mention redonne la version d'origine.
-WITH_MENTION = "--sans-mention" not in sys.argv
+# Version en cours : logo sans mention. --avec-mention ajoute « NETTOYAGE · IMPORT-EXPORT » sous le nom
+# (voie 1, retenue le 10 décembre 2026 puis abandonnée le 17 ; fichiers archivés dans brand/archive/).
+WITH_MENTION = "--avec-mention" in sys.argv
 FDIR = os.environ.get("MONTSERRAT_DIR", os.path.join(_HERE, "fonts")) + os.sep
 VAR_I = FDIR + "Montserrat-Italic[wght].ttf"
 VAR_R = FDIR + "Montserrat[wght].ttf"

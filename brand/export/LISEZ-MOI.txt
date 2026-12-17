@@ -1,5 +1,5 @@
-VERSION EN COURS (décembre 2026) : logo avec la mention « NETTOYAGE · IMPORT-EXPORT » sous le nom.
-La version d'origine, sans mention, est conservée dans brand/archive/export-v1-sans-mention/.
+VERSION EN COURS (17 décembre 2026) : logo d'origine, sans la mention « Nettoyage · Import-Export ».
+La version avec mention est conservée dans brand/archive/export-v2-nettoyage-import-export/.
 
 FIMAT Service — fichiers du logo (version 1, novembre 2026)
 Signature : « La propreté de vos espaces, notre signature d'excellence. »
