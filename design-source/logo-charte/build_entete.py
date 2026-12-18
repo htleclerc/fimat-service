@@ -12,14 +12,14 @@ LOGO_DIR = os.path.join(HERE, "..", "..", "brand", "export", "SVG", "logo-import
 def inline_logo(dark, style):
     name = "logo-horizontal-import-export" + ("_fond-sombre" if dark else "")
     s = open(os.path.join(LOGO_DIR, name + ".svg"), encoding="utf-8").read().strip()
-    s = re.sub(r'<svg [^>]*>', f'<svg viewBox="-10 0 640 170" role="img" aria-label="FIMAT Import-Export" style="{style}">', s, count=1)
+    s = re.sub(r'<svg [^>]*>', f'<svg viewBox="-10 0 640 170" role="img" aria-label="FIMAT Service" style="{style}">', s, count=1)
     s = re.sub(r'id="g([GBN])"', r'id="eg\1"', s).replace("url(#g", "url(#eg")
     s = re.sub(r'<(\w+)([^<>]*?)\s*/>', r'<\1\2></\1>', s)
     return s.replace("\n", "")
 
 THEMES = {
-    "clair": dict(bg="#FFFFFF", ink="#12306B", soft="#4A5A78", label="#1D4FB3", gold="#96690B", rule="#D9A21B", hair="#C9D6EA", title="Papier à en-tête import-export, clair"),
-    "sombre": dict(bg="#FFFFFF", ink="#12306B", soft="#4A5A78", label="#1D4FB3", gold="#96690B", rule="#D9A21B", hair="#C9D6EA", title="Papier à en-tête import-export, en-tête sombre"),
+    "clair": dict(bg="#FFFFFF", ink="#111111", soft="#111111", label="#111111", gold="#96690B", rule="#D9A21B", hair="#C9D6EA", title="Papier à en-tête import-export, clair"),
+    "sombre": dict(bg="#FFFFFF", ink="#111111", soft="#111111", label="#111111", gold="#96690B", rule="#D9A21B", hair="#C9D6EA", title="Papier à en-tête import-export, en-tête sombre"),
 }
 
 def page(mode):

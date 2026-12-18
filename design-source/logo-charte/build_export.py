@@ -289,8 +289,8 @@ ICONS = {
  "site-web": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/>',
 }
 
-# ---- Déclinaison import-export (décembre 2026) : même arc doré, même nom ; le globe, le porte-conteneurs
-# et l'avion remplacent la ville et le pulvérisateur. Version sobre : pas d'étoiles.
+# ---- Déclinaison import-export (décembre 2026) : même arc doré, même nom « FIMAT Service » ; le globe,
+# le porte-conteneurs et l'avion remplacent la ville et le pulvérisateur. Version sobre : pas d'étoiles.
 def pic_ie(dark=False):
     nav = WHITE if dark else NAVY
     hull = WHITE if dark else GN
@@ -321,7 +321,7 @@ def horizontal_ie(dark=False):
     nav = WHITE if dark else NAVY
     return (f'<g transform="translate(-120 26)">{pic_ie(dark)}</g><path d="M350 22V150" fill="none" stroke="{GOLD}" stroke-width="2"/>'
             f'<path d="{text_d("FIMAT", 800, 72, 368, 98, length=240)}" fill="{nav}"/>'
-            f'<path d="{text_d("Import · Export", 700, 31, 370, 140)}" fill="{GG}"/>')
+            f'<path d="{text_d("Service", 700, 36, 370, 142)}" fill="{GG}"/>')
 
 def svg(vb, body):
     x, y, w, h = vb

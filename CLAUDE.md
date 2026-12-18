@@ -21,7 +21,7 @@ Lire ce fichier en entier avant de toucher au code. Les détails sont dans `docs
 | Logo | Proposition **I-3** : ville + maison, pulvérisateur bien visible posé dans la ville, jet doré en arc par-dessus les toits qui entoure le nom |
 | Texte du logo | « FIMAT » en Montserrat ExtraBold Italique, bleu marine ; « Service » en Bold Italique, or |
 | Mention des activités | **Aucune** (17 décembre 2026) : le logo d'origine, sans la ligne « Nettoyage · Import-Export », redevient la version officielle. La version avec mention (voie 1, retenue du 10 au 17 décembre) est archivée dans `brand/archive/` |
-| Logo import-export | Déclinaison **FIMAT Import · Export** (18 décembre 2026) : globe, porte-conteneurs et avion à la place de la ville et du pulvérisateur, même arc et mêmes couleurs ; papier à en-tête sobre clair et sombre dans `brand/papeterie/`. Le même travail est prévu pour le nettoyage |
+| Logo import-export | Déclinaison du logo pour l'import-export (18 décembre 2026) : texte **FIMAT Service** inchangé, globe, porte-conteneurs et avion à la place de la ville et du pulvérisateur, même arc et mêmes couleurs ; papier à en-tête sobre clair et sombre dans `brand/papeterie/`. Le même travail est prévu pour le nettoyage |
 | Signature dans le logo | Une seule ligne, le long du contour **en haut et à droite** ; chaque grand format existe **avec et sans** signature |
 | Couleurs et police | Voir tableau ci-dessous |
 | Prestations du site | Les cinq de la classe 37 (liste ci-dessous) |
