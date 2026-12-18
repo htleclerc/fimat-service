@@ -83,9 +83,9 @@ a{{color:{c['label']}}}a:hover{{color:{c['ink']}}}
 
 <footer style="position:absolute;left:56px;right:56px;bottom:40px;display:flex;flex-direction:column;gap:10px;font-size:10.5px;line-height:1.45;color:{c['soft']}">
 <div style="height:1px;background:{c['hair']}"></div>
-<div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px">
-<span style="font-weight:700;color:{c['ink']}">FIMAT SERVICE</span>
-<span>SIRET [numéro]</span><span>TVA intracom. [numéro]</span><span>EORI [numéro]</span><span>RCS [ville et numéro]</span>
+<div style="display:flex;flex-direction:column;align-items:center;gap:1px;text-align:center">
+<span><span style="font-weight:700;color:{c['ink']}">FIMAT SERVICE</span> · SAS au capital de 2 000 € · 60 rue François 1er, 75008 Paris · RCS Paris 134 022 243</span>
+<span>SIRET [numéro] · TVA intracommunautaire [numéro] · EORI [numéro]</span>
 </div>
 </footer>
 </div>

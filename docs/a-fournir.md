@@ -4,7 +4,7 @@ Demandées lors du plan du site, toujours en attente. Dans la maquette, chacune 
 
 ## Indispensable avant la mise en ligne
 
-Nom légal communiqué : **FIMAT SERVICE** (18 décembre 2026).
+Informations légales (extrait Kbis à jour au 13 décembre 2026, fourni le 18 décembre) : **FIMAT SERVICE**, sigle FS, SAS à associé unique au capital de 2 000 €, **RCS Paris 134 022 243**, EUID FR7501.134022243, siège 60 rue François 1er 75008 Paris (domiciliation StartPlace), immatriculée le 11/12/2026, début d'activité le 09/12/2026. Activités : nettoyage courant de tous types de bâtiments ; import-export de matériel électronique et informatique, objets publicitaires, papeterie, emballage, instruments de musique, produits alimentaires, boissons et produits agricoles (vente aux entreprises pour les boissons alcoolisées).
 
 
 - [ ] Nom de domaine souhaité (l'« adresse parlante »)
@@ -13,7 +13,9 @@ Nom légal communiqué : **FIMAT SERVICE** (18 décembre 2026).
 - [x] Adresse e-mail : contact@fimatservice.fr
 - [x] Adresse postale : 60 rue François 1er, 75008 Paris
 - [ ] Horaires
-- [ ] Numéro SIRET, forme juridique, nom du responsable de publication (mentions légales)
+- [ ] Numéro SIRET (le Kbis donne le SIREN 134 022 243 mais pas le numéro d'établissement), numéro de TVA intracommunautaire, numéro EORI
+- [x] Forme juridique et RCS : SAS, RCS Paris 134 022 243
+- [ ] Nom du responsable de publication (mentions légales du site)
 - [ ] Où envoyer les demandes de devis (e-mail de réception)
 
 ## Pour les engagements et la confiance
