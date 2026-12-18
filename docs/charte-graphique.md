@@ -37,6 +37,10 @@ Trois formats aux mêmes noms : `SVG/` (vectoriel, textes convertis en tracés),
 
 Chaque grand format existe en `_avec-signature` et `_sans-signature`. Prendre « sans » dès que la phrase deviendrait trop petite pour être lue.
 
+## Papier à en-tête import-export (décembre 2026)
+
+A4, même logo, mêmes couleurs et même police que la charte ; le thème import-export passe par le décor : arc doré en trajectoire avec un avion sous l'en-tête, globe en filigrane, porte-conteneurs au bout d'une route pointillée en pied de page. Mentions légales prévues pour le commerce international (SIRET, TVA intracommunautaire, n° EORI, RCS), à compléter. Fichiers : `brand/papeterie/` (PDF, PNG) ; source : `design-source/logo-charte/build_entete.py` → `project/EnteteImportExport.dc.html`.
+
 ## Couleurs
 
 | Nom | Hex |
