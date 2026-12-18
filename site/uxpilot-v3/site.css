@@ -394,3 +394,8 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .lgh{padding-block:118px 44px}
 .ftg{grid-template-columns:minmax(0,1fr)}
 }
+
+/* liens de contact */
+.tel{text-decoration:none}.tel:hover{color:var(--orl)}
+.lead .lt{color:var(--orl);font-weight:700;white-space:nowrap}
+.ft ul a{white-space:nowrap}
