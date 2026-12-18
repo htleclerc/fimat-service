@@ -24,10 +24,15 @@ THEMES = {
 
 def page(mode):
     c = THEMES[mode]; dark = mode == "sombre"
-    band = '<div style="position:absolute;left:0;top:0;width:794px;height:172px;background:radial-gradient(circle at 88% 30%,rgba(59,143,224,.32),rgba(59,143,224,0) 46%),linear-gradient(110deg,#0B1F4D 0%,#12306B 52%,#1D4FB3 100%)"></div>' if dark else ""
-    hsoft = "#C9D6EA" if dark else c["soft"]
+    band = ('<svg viewBox="0 0 794 172" aria-hidden="true" style="position:absolute;left:0;top:0;width:794px;height:172px">'
+            '<path d="M0 0H500L440 172H0Z" style="fill:#12306B"></path>'
+            '<path d="M512 0H528L468 172H452Z" style="fill:#D9A21B"></path>'
+            '<path d="M540 0H545L485 172H480Z" style="fill:#1D4FB3"></path>'
+            '<path d="M468 171.25H794" style="fill:none;stroke:#D9A21B;stroke-width:1.5"></path>'
+            '</svg>') if dark else ""
+    hsoft = c["soft"]
     st, dt = ("228px", "362px") if dark else ("196px", "330px")
-    rl, rt, rh = ("0", "172px", "3px") if dark else ("56px", "136px", "1.5px")
+    rl, rt, rh = ("56px", "136px", "0") if dark else ("56px", "136px", "1.5px")
     lab = f"font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{c['label']}"
     return f'''<!doctype html>
 <html lang="fr">
