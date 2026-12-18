@@ -4,11 +4,14 @@ Demandées lors du plan du site, toujours en attente. Dans la maquette, chacune 
 
 ## Indispensable avant la mise en ligne
 
+Nom légal communiqué : **FIMAT SERVICE** (18 décembre 2026).
+
+
 - [ ] Nom de domaine souhaité (l'« adresse parlante »)
 - [ ] Ville et zone d'intervention (communes desservies)
-- [ ] Téléphone
-- [ ] Adresse e-mail
-- [ ] Adresse postale
+- [x] Téléphone : +33 9 87 48 07 84
+- [x] Adresse e-mail : contact@fimatservice.fr
+- [x] Adresse postale : 60 rue François 1er, 75008 Paris
 - [ ] Horaires
 - [ ] Numéro SIRET, forme juridique, nom du responsable de publication (mentions légales)
 - [ ] Où envoyer les demandes de devis (e-mail de réception)

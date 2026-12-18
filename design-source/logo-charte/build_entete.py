@@ -51,10 +51,10 @@ a{{color:{c['label']}}}a:hover{{color:{c['ink']}}}
 <header style="position:absolute;left:56px;right:56px;top:44px;display:flex;align-items:center;justify-content:space-between;gap:24px">
 {inline_logo(dark, "width:226px;height:auto;display:block")}
 <div style="display:flex;flex-direction:column;align-items:flex-end;gap:1px;text-align:right;font-size:11.5px;color:{hsoft}">
-<span>[Adresse]</span>
-<span>[Code postal, ville, pays]</span>
-<span>[Téléphone]</span>
-<span>[E-mail] · [Site web]</span>
+<span>60 rue François 1er</span>
+<span>75008 Paris, France</span>
+<span>+33 9 87 48 07 84</span>
+<span>contact@fimatservice.fr</span>
 </div>
 </header>
 <div style="position:absolute;left:{rl};right:{rl};top:{rt};height:{rh};background:{c['rule']}"></div>
@@ -74,12 +74,12 @@ a{{color:{c['label']}}}a:hover{{color:{c['ink']}}}
 <span>[Code postal, ville, pays]</span>
 </div>
 </section>
-<p style="position:absolute;right:72px;top:{dt};margin:0;color:{c['soft']}">[Ville], le [date]</p>
+<p style="position:absolute;right:72px;top:{dt};margin:0;color:{c['soft']}">Paris, le [date]</p>
 
 <footer style="position:absolute;left:56px;right:56px;bottom:40px;display:flex;flex-direction:column;gap:10px;font-size:10.5px;line-height:1.45;color:{c['soft']}">
 <div style="height:1px;background:{c['hair']}"></div>
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px">
-<span><span style="font-weight:800;font-style:italic;color:{c['ink']}">FIMAT</span> <span style="font-weight:700;font-style:italic;color:{c['gold']}">Import · Export</span></span>
+<span style="font-weight:700;color:{c['ink']}">FIMAT SERVICE</span>
 <span>SIRET [numéro]</span><span>TVA intracom. [numéro]</span><span>EORI [numéro]</span><span>RCS [ville et numéro]</span>
 </div>
 </footer>
