@@ -83,7 +83,8 @@ h2{font-size:clamp(32px,3.6vw,48px)}
 .mf{padding-block:clamp(96px,11vw,160px);text-align:center}
 .mf i{display:block;width:48px;height:4px;background:var(--or);margin:0 auto 34px;transform-origin:center}
 .mf p{margin:0 auto;max-width:21em;font-size:clamp(32px,4vw,58px);font-weight:800;line-height:1.12;letter-spacing:-.03em}
-.mf p span{display:block;color:var(--sl)}
+.mf p>span{display:block;color:var(--sl)}
+.mf p .w{display:inline}
 
 /* prestations */
 .pr{padding-block:0 clamp(96px,10vw,140px)}
