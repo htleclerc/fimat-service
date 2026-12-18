@@ -24,7 +24,7 @@ THEMES = {
 
 def page(mode):
     c = THEMES[mode]; dark = mode == "sombre"
-    band = '<div style="position:absolute;left:0;top:0;width:794px;height:172px;background:#0B1F4D"></div>' if dark else ""
+    band = '<div style="position:absolute;left:0;top:0;width:794px;height:172px;background:radial-gradient(circle at 88% 30%,rgba(59,143,224,.32),rgba(59,143,224,0) 46%),linear-gradient(110deg,#0B1F4D 0%,#12306B 52%,#1D4FB3 100%)"></div>' if dark else ""
     hsoft = "#C9D6EA" if dark else c["soft"]
     st, dt = ("228px", "362px") if dark else ("196px", "330px")
     rl, rt, rh = ("0", "172px", "3px") if dark else ("56px", "136px", "1.5px")
