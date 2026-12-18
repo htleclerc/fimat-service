@@ -399,3 +399,8 @@ body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
 .tel{text-decoration:none}.tel:hover{color:var(--orl)}
 .lead .lt{color:var(--orl);font-weight:700;white-space:nowrap}
 .ft ul a{white-space:nowrap}
+
+/* communes desservies */
+.cms{list-style:none;margin:-10px 0 32px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.cms li{padding:7px 14px;border-radius:999px;background:var(--gr);color:var(--ma);font-size:14.5px;font-weight:600}
+.cms li.more{background:none;box-shadow:inset 0 0 0 1.5px var(--or);color:var(--ord)}

@@ -5,7 +5,7 @@ Demandées lors du plan du site, toujours en attente. Dans la maquette, chacune 
 ## Indispensable avant la mise en ligne
 
 - [ ] Nom de domaine souhaité (l'« adresse parlante »)
-- [ ] Ville et zone d'intervention (communes desservies)
+- [x] Ville et zone d'intervention : Lille et sa métropole (MEL) pour le moment
 - [x] Téléphone
 - [x] Adresse e-mail
 - [x] Adresse postale
