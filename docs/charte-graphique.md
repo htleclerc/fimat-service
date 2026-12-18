@@ -41,7 +41,7 @@ Chaque grand format existe en `_avec-signature` et `_sans-signature`. Prendre «
 
 Logo **FIMAT Import · Export** : même arc doré, même « FIMAT », même police et mêmes couleurs que le logo de nettoyage ; le globe, le porte-conteneurs et l'avion (au bout de l'arc) remplacent la ville et le pulvérisateur, et « Import · Export » remplace « Service ». Version sobre, sans étoiles. Fichiers : `brand/export/*/logo-import-export/` (horizontal et pictogramme, fond clair et fond sombre) ; code : `pic_ie()` et `horizontal_ie()` dans `build_export.py`.
 
-Papier à en-tête A4 sobre, en version claire et sombre : logo à gauche, coordonnées à droite, filet doré, bloc références / destinataire / date, pied de page avec SIRET, TVA intracommunautaire, EORI et RCS (à compléter). Fichiers : `brand/papeterie/` (PDF, PNG) ; source : `design-source/logo-charte/build_entete.py`.
+Papier à en-tête A4 sobre, en deux versions (page blanche dans les deux cas ; la version « sombre » n'a que le bandeau d'en-tête en bleu marine, avec un filet doré dessous) : logo à gauche, coordonnées à droite, filet doré, bloc références / destinataire / date, pied de page avec SIRET, TVA intracommunautaire, EORI et RCS (à compléter). Fichiers : `brand/papeterie/` (PDF, PNG) ; source : `design-source/logo-charte/build_entete.py`.
 
 Prévu ensuite : le même papier à en-tête pour l'activité de nettoyage.
 

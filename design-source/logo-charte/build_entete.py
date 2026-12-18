@@ -19,11 +19,15 @@ def inline_logo(dark, style):
 
 THEMES = {
     "clair": dict(bg="#FFFFFF", ink="#12306B", soft="#4A5A78", label="#1D4FB3", gold="#96690B", rule="#D9A21B", hair="#C9D6EA", title="Papier à en-tête import-export, clair"),
-    "sombre": dict(bg="#0B1F4D", ink="#FFFFFF", soft="#C9D6EA", label="#F0C24F", gold="#F0C24F", rule="#D9A21B", hair="#2E4A86", title="Papier à en-tête import-export, sombre"),
+    "sombre": dict(bg="#FFFFFF", ink="#12306B", soft="#4A5A78", label="#1D4FB3", gold="#96690B", rule="#D9A21B", hair="#C9D6EA", title="Papier à en-tête import-export, en-tête sombre"),
 }
 
 def page(mode):
     c = THEMES[mode]; dark = mode == "sombre"
+    band = '<div style="position:absolute;left:0;top:0;width:794px;height:172px;background:#0B1F4D"></div>' if dark else ""
+    hsoft = "#C9D6EA" if dark else c["soft"]
+    st, dt = ("228px", "362px") if dark else ("196px", "330px")
+    rl, rt, rh = ("0", "172px", "3px") if dark else ("56px", "136px", "1.5px")
     lab = f"font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:{c['label']}"
     return f'''<!doctype html>
 <html lang="fr">
@@ -43,18 +47,19 @@ a{{color:{c['label']}}}a:hover{{color:{c['ink']}}}
 </helmet>
 <div style="width:794px;height:1123px;box-sizing:border-box;position:relative;overflow:hidden;background:{c['bg']};color:{c['ink']};font-family:Montserrat,'Trebuchet MS',Arial,sans-serif;font-size:13px;line-height:1.5">
 
+{band}
 <header style="position:absolute;left:56px;right:56px;top:44px;display:flex;align-items:center;justify-content:space-between;gap:24px">
 {inline_logo(dark, "width:226px;height:auto;display:block")}
-<div style="display:flex;flex-direction:column;align-items:flex-end;gap:1px;text-align:right;font-size:11.5px;color:{c['soft']}">
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:1px;text-align:right;font-size:11.5px;color:{hsoft}">
 <span>[Adresse]</span>
 <span>[Code postal, ville, pays]</span>
 <span>[Téléphone]</span>
 <span>[E-mail] · [Site web]</span>
 </div>
 </header>
-<div style="position:absolute;left:56px;right:56px;top:136px;height:1.5px;background:{c['rule']}"></div>
+<div style="position:absolute;left:{rl};right:{rl};top:{rt};height:{rh};background:{c['rule']}"></div>
 
-<section style="position:absolute;left:72px;right:72px;top:196px;display:flex;justify-content:space-between;gap:32px">
+<section style="position:absolute;left:72px;right:72px;top:{st};display:flex;justify-content:space-between;gap:32px">
 <div style="display:flex;flex-direction:column;gap:3px;color:{c['soft']}">
 <span style="{lab}">Références</span>
 <span>Réf. : [référence]</span>
@@ -69,7 +74,7 @@ a{{color:{c['label']}}}a:hover{{color:{c['ink']}}}
 <span>[Code postal, ville, pays]</span>
 </div>
 </section>
-<p style="position:absolute;right:72px;top:330px;margin:0;color:{c['soft']}">[Ville], le [date]</p>
+<p style="position:absolute;right:72px;top:{dt};margin:0;color:{c['soft']}">[Ville], le [date]</p>
 
 <footer style="position:absolute;left:56px;right:56px;bottom:40px;display:flex;flex-direction:column;gap:10px;font-size:10.5px;line-height:1.45;color:{c['soft']}">
 <div style="height:1px;background:{c['hair']}"></div>
