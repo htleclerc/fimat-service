@@ -289,6 +289,40 @@ ICONS = {
  "site-web": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/>',
 }
 
+# ---- Déclinaison import-export (décembre 2026) : même arc doré, même nom ; le globe, le porte-conteneurs
+# et l'avion remplacent la ville et le pulvérisateur. Version sobre : pas d'étoiles.
+def pic_ie(dark=False):
+    nav = WHITE if dark else NAVY
+    hull = WHITE if dark else GN
+    gfill, gline, gedge = ("#FFFFFF", "#3B8FE0", "#3B8FE0") if dark else (AZUR, "#8DB8EC", SKY)
+    gop = ' fill-opacity=".08"' if dark else ""
+    ctn = [ROYAL, GG, SKY if dark else NAVY, ROYAL] if not dark else [SKY, GG, WHITE, SKY]
+    ctn2 = [NAVY if not dark else WHITE, ROYAL if not dark else SKY, GG]
+    def box(x, y, f):
+        return (f'<rect x="{x}" y="{y}" width="40" height="18" rx="1.5" fill="{f}"/>'
+                f'<path d="M{x+7} {y+3.5}V{y+14.5}M{x+13.5} {y+3.5}V{y+14.5}M{x+20} {y+3.5}V{y+14.5}M{x+26.5} {y+3.5}V{y+14.5}M{x+33} {y+3.5}V{y+14.5}" '
+                f'fill="none" stroke="{NAVY if dark else WHITE}" stroke-width="1.6" stroke-linecap="round" opacity=".45"/>')
+    s = f'<path d="{ARC}" fill="{GG}"/>'
+    s += f'<path d="M198 124A88 88 0 0 1 374 124Z" fill="{gfill}"{gop}/>'
+    s += (f'<path d="M227 124A57 88 0 0 1 345 124M257 124A29 88 0 0 1 315 124M286 36V124M205 88H367M228 56H344" '
+          f'fill="none" stroke="{gline}" stroke-width="2"/>')
+    s += f'<path d="M198 124A88 88 0 0 1 374 124" fill="none" stroke="{gedge}" stroke-width="3"/>'
+    for i, x in enumerate((186, 228, 270, 312)):
+        s += box(x, 82, ctn[i])
+    for i, x in enumerate((207, 249, 291)):
+        s += box(x, 64, ctn2[i])
+    s += f'<rect x="354" y="56" width="22" height="44" fill="{nav}"/><path d="M358 62h14v6h-14zM358 73h14v6h-14z" fill="{NAVY if dark else AZUR}"/>'
+    s += f'<path d="M168 100H392V112Q392 124 380 124H190Z" fill="{hull}"/>'
+    s += f'<path d="M190 110H382" fill="none" stroke="{NAVY if dark else WHITE}" stroke-width="2.5" stroke-linecap="round" opacity=".4"/>'
+    s += f'<g transform="translate(374 24) rotate(32)"><path d="M18 0C18 -2.5 12 -4 6 -4L-2 -16H-7L-3 -4H-10L-14 -9H-17L-15 0L-17 9H-14L-10 4H-3L-7 16H-2L6 4C12 4 18 2.5 18 0Z" fill="{nav}"/></g>'
+    return s
+
+def horizontal_ie(dark=False):
+    nav = WHITE if dark else NAVY
+    return (f'<g transform="translate(-120 26)">{pic_ie(dark)}</g><path d="M350 22V150" fill="none" stroke="{GOLD}" stroke-width="2"/>'
+            f'<path d="{text_d("FIMAT", 800, 72, 368, 98, length=240)}" fill="{nav}"/>'
+            f'<path d="{text_d("Import · Export", 700, 31, 370, 140)}" fill="{GG}"/>')
+
 def svg(vb, body):
     x, y, w, h = vb
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x} {y} {w} {h}" width="{w}" height="{h}">\n{GRADS}\n{body}\n</svg>\n'
@@ -325,6 +359,12 @@ ITEMS = [
  ("publication-1080" + B, "reseaux-sociaux", (0, 0, 1080, 1080), post(False), NAVY, 1080),
  ("signature-mail-logo-320", "email", VN, logo_full(False), WHITE, 320),
  ("signature-mail-horizontal-400", "email", HN, horizontal(False), WHITE, 400),
+]
+ITEMS += [
+ ("logo-horizontal-import-export", "logo-import-export", (-10, 0, 640, 170), horizontal_ie(), WHITE, 2400),
+ ("logo-horizontal-import-export_fond-sombre", "logo-import-export", (-10, 0, 640, 170), horizontal_ie(True), NAVY, 2400),
+ ("pictogramme-import-export", "logo-import-export", (116, -24, 352, 162), pic_ie(), WHITE, 2000),
+ ("pictogramme-import-export_fond-sombre", "logo-import-export", (116, -24, 352, 162), pic_ie(True), NAVY, 2000),
 ]
 for k, v in ICONS.items():
     body = f'<g fill="none" stroke="{NAVY}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{v}</g>'

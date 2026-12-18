@@ -37,9 +37,13 @@ Trois formats aux mêmes noms : `SVG/` (vectoriel, textes convertis en tracés),
 
 Chaque grand format existe en `_avec-signature` et `_sans-signature`. Prendre « sans » dès que la phrase deviendrait trop petite pour être lue.
 
-## Papier à en-tête import-export (décembre 2026)
+## Déclinaison import-export (18 décembre 2026)
 
-A4, même logo, mêmes couleurs et même police que la charte ; le thème import-export passe par le décor : arc doré en trajectoire avec un avion sous l'en-tête, globe en filigrane, porte-conteneurs au bout d'une route pointillée en pied de page. Mentions légales prévues pour le commerce international (SIRET, TVA intracommunautaire, n° EORI, RCS), à compléter. Fichiers : `brand/papeterie/` (PDF, PNG) ; source : `design-source/logo-charte/build_entete.py` → `project/EnteteImportExport.dc.html`.
+Logo **FIMAT Import · Export** : même arc doré, même « FIMAT », même police et mêmes couleurs que le logo de nettoyage ; le globe, le porte-conteneurs et l'avion (au bout de l'arc) remplacent la ville et le pulvérisateur, et « Import · Export » remplace « Service ». Version sobre, sans étoiles. Fichiers : `brand/export/*/logo-import-export/` (horizontal et pictogramme, fond clair et fond sombre) ; code : `pic_ie()` et `horizontal_ie()` dans `build_export.py`.
+
+Papier à en-tête A4 sobre, en version claire et sombre : logo à gauche, coordonnées à droite, filet doré, bloc références / destinataire / date, pied de page avec SIRET, TVA intracommunautaire, EORI et RCS (à compléter). Fichiers : `brand/papeterie/` (PDF, PNG) ; source : `design-source/logo-charte/build_entete.py`.
+
+Prévu ensuite : le même papier à en-tête pour l'activité de nettoyage.
 
 ## Couleurs
 
